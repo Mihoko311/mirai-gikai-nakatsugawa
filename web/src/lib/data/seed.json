@@ -1,1620 +1,2050 @@
 {
- "sessions": [
-  {
-   "id": "r8-may-extra",
-   "name": "令和8年第2回臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-05-07",
-   "ends_on": null,
-   "status": "held",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
-   "sort_order": 1,
-   "summary": "2026年5月7日に開会。議案2件・報告4件の計6件を収録。審議結果は公式サイトの会議結果（画像）で公表されていますが、未転記です。"
-  },
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "held",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "sort_order": 2,
-   "summary": "議案12件・報告2件・意見書1件の計15件を収録（議第60号は公式資料で未確認のため未収録）。一般質問は12人が通告しています。審議結果と答弁要旨は未転記です。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第3回定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "held",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "sort_order": 3,
-   "summary": "議案8件・認定2件・意見書1件・請願2件の計13件を収録。請願2件はいずれも2026年9月28日に不採択。一般質問は12人が通告しています。その他の審議結果と答弁要旨は未転記です。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第4回定例会",
-   "kind": "定例会",
-   "starts_on": "2026-12-07",
-   "ends_on": null,
-   "status": "held",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "sort_order": 4,
-   "summary": "2026年12月7日に開会。議案14件・報告3件・意見書1件の計18件を収録。一般質問は11人が通告しています。審議結果は公式サイトの会議結果（画像）で公表されていますが、未転記です。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/",
-   "sort_order": 5,
-   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "ogaki-r8-may-extra-01",
-   "session_id": "r8-may-extra",
-   "number_label": "議第46号",
-   "kind": "議案",
-   "title": "大垣市行政財産の目的外使用に係る使用料徴収条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "ogaki-r8-may-extra-02",
-   "session_id": "r8-may-extra",
-   "number_label": "議第47号",
-   "kind": "議案",
-   "title": "大垣市監査委員の選任について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "ogaki-r8-may-extra-03",
-   "session_id": "r8-may-extra",
-   "number_label": "報第5号",
-   "kind": "報告",
-   "title": "専決処分の報告並びにその承認について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "ogaki-r8-may-extra-04",
-   "session_id": "r8-may-extra",
-   "number_label": "報第6号",
-   "kind": "報告",
-   "title": "専決処分の報告並びにその承認について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "ogaki-r8-may-extra-05",
-   "session_id": "r8-may-extra",
-   "number_label": "報第7号",
-   "kind": "報告",
-   "title": "専決処分の報告並びにその承認について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "ogaki-r8-may-extra-06",
-   "session_id": "r8-may-extra",
-   "number_label": "報第8号",
-   "kind": "報告",
-   "title": "弾力条項適用の報告について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "ogaki-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "議第48号",
-   "kind": "議案",
-   "title": "令和8年度大垣市一般会計補正予算（第2号）",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "ogaki-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議第49号",
-   "kind": "議案",
-   "title": "大垣市職員の分限に関する条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "ogaki-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議第50号",
-   "kind": "議案",
-   "title": "大垣市税条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "ogaki-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議第51号",
-   "kind": "議案",
-   "title": "大垣市国民健康保険条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "ogaki-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議第52号",
-   "kind": "議案",
-   "title": "大垣市介護保険条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "ogaki-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議第53号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "ogaki-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議第54号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "ogaki-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議第55号",
-   "kind": "議案",
-   "title": "損害賠償の額の決定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "ogaki-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議第56号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "ogaki-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議第57号",
-   "kind": "議案",
-   "title": "市道路線の廃止について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "ogaki-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議第58号",
-   "kind": "議案",
-   "title": "大垣市副市長の選任について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "ogaki-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議第59号",
-   "kind": "議案",
-   "title": "大垣市農業委員会委員の任命について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "ogaki-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "報第9号",
-   "kind": "報告",
-   "title": "繰越計算書の報告について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "ogaki-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "報第10号",
-   "kind": "報告",
-   "title": "繰越計算書の報告について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "ogaki-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "意見書",
-   "kind": "意見書",
-   "title": "安定的な皇位継承に係る国会議論促進を求める意見書",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "ogaki-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "議第61号",
-   "kind": "議案",
-   "title": "令和8年度大垣市一般会計補正予算（第3号）",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "ogaki-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議第62号",
-   "kind": "議案",
-   "title": "令和8年度大垣市国民健康保険事業会計補正予算（第1号）",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "ogaki-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議第63号",
-   "kind": "議案",
-   "title": "令和8年度大垣市介護保険事業会計補正予算（第1号）",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "ogaki-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議第64号",
-   "kind": "議案",
-   "title": "大垣市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "ogaki-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議第65号",
-   "kind": "議案",
-   "title": "大垣市景観条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "ogaki-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議第66号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "ogaki-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議第67号",
-   "kind": "議案",
-   "title": "令和7年度大垣市公営企業会計未処分利益剰余金の処分について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "ogaki-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議第68号",
-   "kind": "議案",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "ogaki-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "認第1号",
-   "kind": "認定",
-   "title": "令和7年度大垣市一般会計及び特別会計決算の認定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "ogaki-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "認第2号",
-   "kind": "認定",
-   "title": "令和7年度大垣市公営企業会計決算の認定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "ogaki-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "意見書",
-   "kind": "意見書",
-   "title": "ドナーミルクの利用拡大を求める意見書",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "ogaki-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "「核兵器禁止条約」に署名・批准を求める意見書採択についての請願書",
-   "result": "不採択",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "ogaki-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "請願第2号",
-   "kind": "請願",
-   "title": "要配慮個人情報の本人同意なき第三者提供の見直しを求める意見書提出についての請願",
-   "result": "不採択",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "ogaki-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "議第69号",
-   "kind": "議案",
-   "title": "令和8年度大垣市一般会計補正予算（第4号）",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "ogaki-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議第70号",
-   "kind": "議案",
-   "title": "令和8年度大垣市病院事業会計補正予算（第1号）",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "ogaki-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議第71号",
-   "kind": "議案",
-   "title": "大垣市職員の給与に関する条例等の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "ogaki-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議第72号",
-   "kind": "議案",
-   "title": "大垣市心身障害者医療費助成金条例等の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "ogaki-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議第73号",
-   "kind": "議案",
-   "title": "大垣市下水道条例の一部改正について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "ogaki-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議第74号",
-   "kind": "議案",
-   "title": "請負契約の締結について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "ogaki-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議第75号",
-   "kind": "議案",
-   "title": "請負契約の締結について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "ogaki-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議第76号",
-   "kind": "議案",
-   "title": "財産の無償譲渡について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "ogaki-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議第77号",
-   "kind": "議案",
-   "title": "財産の無償譲渡について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "ogaki-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議第78号",
-   "kind": "議案",
-   "title": "損害賠償の額の決定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "ogaki-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議第79号",
-   "kind": "議案",
-   "title": "損害賠償の額の決定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "ogaki-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議第80号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "ogaki-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議第81号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "ogaki-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議第82号",
-   "kind": "議案",
-   "title": "大垣市教育委員会委員の任命について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "ogaki-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "報第11号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "ogaki-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "報第12号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "ogaki-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "報第13号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "ogaki-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "意見書",
-   "kind": "意見書",
-   "title": "医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書",
-   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "ogaki-r8-may-extra-01",
-   "level": "normal",
-   "summary": "議第46号 大垣市行政財産の目的外使用に係る使用料徴収条例の一部改正について",
-   "body": "令和8年第2回臨時会の議第46号「大垣市行政財産の目的外使用に係る使用料徴収条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-may-extra-02",
-   "level": "normal",
-   "summary": "議第47号 大垣市監査委員の選任について",
-   "body": "令和8年第2回臨時会の議第47号「大垣市監査委員の選任について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-may-extra-03",
-   "level": "normal",
-   "summary": "報第5号 専決処分の報告並びにその承認について",
-   "body": "令和8年第2回臨時会の報第5号「専決処分の報告並びにその承認について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-may-extra-04",
-   "level": "normal",
-   "summary": "報第6号 専決処分の報告並びにその承認について",
-   "body": "令和8年第2回臨時会の報第6号「専決処分の報告並びにその承認について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-may-extra-05",
-   "level": "normal",
-   "summary": "報第7号 専決処分の報告並びにその承認について",
-   "body": "令和8年第2回臨時会の報第7号「専決処分の報告並びにその承認について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-may-extra-06",
-   "level": "normal",
-   "summary": "報第8号 弾力条項適用の報告について",
-   "body": "令和8年第2回臨時会の報第8号「弾力条項適用の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-01",
-   "level": "normal",
-   "summary": "議第48号 令和8年度大垣市一般会計補正予算（第2号）",
-   "body": "令和8年第2回定例会の議第48号「令和8年度大垣市一般会計補正予算（第2号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-02",
-   "level": "normal",
-   "summary": "議第49号 大垣市職員の分限に関する条例の一部改正について",
-   "body": "令和8年第2回定例会の議第49号「大垣市職員の分限に関する条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-03",
-   "level": "normal",
-   "summary": "議第50号 大垣市税条例の一部改正について",
-   "body": "令和8年第2回定例会の議第50号「大垣市税条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-04",
-   "level": "normal",
-   "summary": "議第51号 大垣市国民健康保険条例の一部改正について",
-   "body": "令和8年第2回定例会の議第51号「大垣市国民健康保険条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-05",
-   "level": "normal",
-   "summary": "議第52号 大垣市介護保険条例の一部改正について",
-   "body": "令和8年第2回定例会の議第52号「大垣市介護保険条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-06",
-   "level": "normal",
-   "summary": "議第53号 財産の取得について",
-   "body": "令和8年第2回定例会の議第53号「財産の取得について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-07",
-   "level": "normal",
-   "summary": "議第54号 財産の取得について",
-   "body": "令和8年第2回定例会の議第54号「財産の取得について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-08",
-   "level": "normal",
-   "summary": "議第55号 損害賠償の額の決定について",
-   "body": "令和8年第2回定例会の議第55号「損害賠償の額の決定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-09",
-   "level": "normal",
-   "summary": "議第56号 市道路線の認定について",
-   "body": "令和8年第2回定例会の議第56号「市道路線の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-10",
-   "level": "normal",
-   "summary": "議第57号 市道路線の廃止について",
-   "body": "令和8年第2回定例会の議第57号「市道路線の廃止について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-11",
-   "level": "normal",
-   "summary": "議第58号 大垣市副市長の選任について",
-   "body": "令和8年第2回定例会の議第58号「大垣市副市長の選任について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-12",
-   "level": "normal",
-   "summary": "議第59号 大垣市農業委員会委員の任命について",
-   "body": "令和8年第2回定例会の議第59号「大垣市農業委員会委員の任命について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-13",
-   "level": "normal",
-   "summary": "報第9号 繰越計算書の報告について",
-   "body": "令和8年第2回定例会の報第9号「繰越計算書の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-14",
-   "level": "normal",
-   "summary": "報第10号 繰越計算書の報告について",
-   "body": "令和8年第2回定例会の報第10号「繰越計算書の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-june-15",
-   "level": "normal",
-   "summary": "意見書 安定的な皇位継承に係る国会議論促進を求める意見書",
-   "body": "令和8年第2回定例会の意見書「安定的な皇位継承に係る国会議論促進を求める意見書」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html"
-  },
-  {
-   "bill_id": "ogaki-r8-september-01",
-   "level": "normal",
-   "summary": "議第61号 令和8年度大垣市一般会計補正予算（第3号）",
-   "body": "令和8年第3回定例会の議第61号「令和8年度大垣市一般会計補正予算（第3号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-02",
-   "level": "normal",
-   "summary": "議第62号 令和8年度大垣市国民健康保険事業会計補正予算（第1号）",
-   "body": "令和8年第3回定例会の議第62号「令和8年度大垣市国民健康保険事業会計補正予算（第1号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-03",
-   "level": "normal",
-   "summary": "議第63号 令和8年度大垣市介護保険事業会計補正予算（第1号）",
-   "body": "令和8年第3回定例会の議第63号「令和8年度大垣市介護保険事業会計補正予算（第1号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-04",
-   "level": "normal",
-   "summary": "議第64号 大垣市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
-   "body": "令和8年第3回定例会の議第64号「大垣市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-05",
-   "level": "normal",
-   "summary": "議第65号 大垣市景観条例の一部改正について",
-   "body": "令和8年第3回定例会の議第65号「大垣市景観条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-06",
-   "level": "normal",
-   "summary": "議第66号 財産の取得について",
-   "body": "令和8年第3回定例会の議第66号「財産の取得について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-07",
-   "level": "normal",
-   "summary": "議第67号 令和7年度大垣市公営企業会計未処分利益剰余金の処分について",
-   "body": "令和8年第3回定例会の議第67号「令和7年度大垣市公営企業会計未処分利益剰余金の処分について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-08",
-   "level": "normal",
-   "summary": "議第68号 人権擁護委員候補者の推薦について",
-   "body": "令和8年第3回定例会の議第68号「人権擁護委員候補者の推薦について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-09",
-   "level": "normal",
-   "summary": "認第1号 令和7年度大垣市一般会計及び特別会計決算の認定について",
-   "body": "令和8年第3回定例会の認第1号「令和7年度大垣市一般会計及び特別会計決算の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-10",
-   "level": "normal",
-   "summary": "認第2号 令和7年度大垣市公営企業会計決算の認定について",
-   "body": "令和8年第3回定例会の認第2号「令和7年度大垣市公営企業会計決算の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-september-11",
-   "level": "normal",
-   "summary": "意見書 ドナーミルクの利用拡大を求める意見書",
-   "body": "令和8年第3回定例会の意見書「ドナーミルクの利用拡大を求める意見書」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html"
-  },
-  {
-   "bill_id": "ogaki-r8-september-12",
-   "level": "normal",
-   "summary": "請願第1号 「核兵器禁止条約」に署名・批准を求める意見書採択についての請願書",
-   "body": "令和8年第3回定例会に提出された請願第1号「「核兵器禁止条約」に署名・批准を求める意見書採択についての請願書」です。公式の請願・陳情ページによると、2026年9月28日に不採択となりました。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html"
-  },
-  {
-   "bill_id": "ogaki-r8-september-13",
-   "level": "normal",
-   "summary": "請願第2号 要配慮個人情報の本人同意なき第三者提供の見直しを求める意見書提出についての請願",
-   "body": "令和8年第3回定例会に提出された請願第2号「要配慮個人情報の本人同意なき第三者提供の見直しを求める意見書提出についての請願」です。公式の請願・陳情ページによると、2026年9月28日に不採択となりました。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html"
-  },
-  {
-   "bill_id": "ogaki-r8-december-01",
-   "level": "normal",
-   "summary": "議第69号 令和8年度大垣市一般会計補正予算（第4号）",
-   "body": "令和8年第4回定例会の議第69号「令和8年度大垣市一般会計補正予算（第4号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-02",
-   "level": "normal",
-   "summary": "議第70号 令和8年度大垣市病院事業会計補正予算（第1号）",
-   "body": "令和8年第4回定例会の議第70号「令和8年度大垣市病院事業会計補正予算（第1号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-03",
-   "level": "normal",
-   "summary": "議第71号 大垣市職員の給与に関する条例等の一部改正について",
-   "body": "令和8年第4回定例会の議第71号「大垣市職員の給与に関する条例等の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-04",
-   "level": "normal",
-   "summary": "議第72号 大垣市心身障害者医療費助成金条例等の一部改正について",
-   "body": "令和8年第4回定例会の議第72号「大垣市心身障害者医療費助成金条例等の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-05",
-   "level": "normal",
-   "summary": "議第73号 大垣市下水道条例の一部改正について",
-   "body": "令和8年第4回定例会の議第73号「大垣市下水道条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-06",
-   "level": "normal",
-   "summary": "議第74号 請負契約の締結について",
-   "body": "令和8年第4回定例会の議第74号「請負契約の締結について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-07",
-   "level": "normal",
-   "summary": "議第75号 請負契約の締結について",
-   "body": "令和8年第4回定例会の議第75号「請負契約の締結について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-08",
-   "level": "normal",
-   "summary": "議第76号 財産の無償譲渡について",
-   "body": "令和8年第4回定例会の議第76号「財産の無償譲渡について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-09",
-   "level": "normal",
-   "summary": "議第77号 財産の無償譲渡について",
-   "body": "令和8年第4回定例会の議第77号「財産の無償譲渡について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-10",
-   "level": "normal",
-   "summary": "議第78号 損害賠償の額の決定について",
-   "body": "令和8年第4回定例会の議第78号「損害賠償の額の決定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-11",
-   "level": "normal",
-   "summary": "議第79号 損害賠償の額の決定について",
-   "body": "令和8年第4回定例会の議第79号「損害賠償の額の決定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-12",
-   "level": "normal",
-   "summary": "議第80号 指定管理者の指定について",
-   "body": "令和8年第4回定例会の議第80号「指定管理者の指定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-13",
-   "level": "normal",
-   "summary": "議第81号 市道路線の認定について",
-   "body": "令和8年第4回定例会の議第81号「市道路線の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-14",
-   "level": "normal",
-   "summary": "議第82号 大垣市教育委員会委員の任命について",
-   "body": "令和8年第4回定例会の議第82号「大垣市教育委員会委員の任命について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-15",
-   "level": "normal",
-   "summary": "報第11号 専決処分の報告について",
-   "body": "令和8年第4回定例会の報第11号「専決処分の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-16",
-   "level": "normal",
-   "summary": "報第12号 専決処分の報告について",
-   "body": "令和8年第4回定例会の報第12号「専決処分の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-17",
-   "level": "normal",
-   "summary": "報第13号 専決処分の報告について",
-   "body": "令和8年第4回定例会の報第13号「専決処分の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
-  },
-  {
-   "bill_id": "ogaki-r8-december-18",
-   "level": "normal",
-   "summary": "意見書 医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書",
-   "body": "令和8年第4回定例会の意見書「医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "中田としや",
-   "faction": "日本共産党",
-   "topics": [
-    "国民健康保険について",
-    "農業委員会について",
-    "市民病院について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "粥川加奈子",
-   "faction": "民主クラブ",
-   "topics": [
-    "獣害対策について",
-    "水害対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "小田環",
-   "faction": "無所属の会",
-   "topics": [
-    "岐阜朝鮮学園の３市に対する補助金の多重申請について",
-    "ＮＨＫ未契約が引き起こした大垣市の不必要な財政支出について",
-    "クマ被害を起こさないための対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "梅崎げんいち",
-   "faction": "市議会公明党",
-   "topics": [
-    "高齢者の肺炎予防について",
-    "感震ブレーカーの普及啓発と設置促進の補助金制度創設について",
-    "ツキノワグマによる人身・生活環境等の被害防止について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "安藤よしひろ",
-   "faction": "大垣市議会自由民主党緑風会",
-   "topics": [
-    "地域防災を支える排水機場について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "小原一喜",
-   "faction": "大垣の風",
-   "topics": [
-    "学校における水泳授業の在り方について",
-    "南部学校給食センターＰＦＩ事業の事後評価について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "田中孝典",
-   "faction": "緑風会",
-   "topics": [
-    "ドローンを中心にした大垣市成長政策の実現について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "種田昌克",
-   "faction": "緑風会",
-   "topics": [
-    "大垣城の耐震性等について",
-    "電子投票の導入について",
-    "電子回覧板について",
-    "文化の担い手への支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "宮脇ちえ",
-   "faction": "市議会公明党",
-   "topics": [
-    "発達性読み書き障害（ディスレクシア）について",
-    "東公園整備事業における住民・子どもの意見反映とスケジュールについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "本田ゆみこ",
-   "faction": "市民ネットワーク",
-   "topics": [
-    "合理的配慮について",
-    "子どもの学習・生活支援について",
-    "ガキペイについて",
-    "守屋多々志美術館について",
-    "大垣駅南前地区市街地再開発事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "はんざわ多美",
-   "faction": "日本共産党",
-   "topics": [
-    "駅通りの商店街活性化に向けた取組について",
-    "夏休みのスイトピアセンターこどもんちについて",
-    "ガキペイカード利用の進捗について",
-    "介護保険の認定調査事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "長谷川つよし",
-   "faction": "緑風会",
-   "topics": [
-    "自治体ＤＸについて",
-    "地域おこし協力隊等事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "田中孝典",
-   "faction": "緑風会",
-   "topics": [
-    "激甚化する災害に対する防災施策の強化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "梅崎げんいち",
-   "faction": "市議会公明党",
-   "topics": [
-    "災害時における応援職員の受入れ体制について",
-    "医療的ケア児支援法の改正を踏まえた切れ目のない地域支援体制の構築について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "小田環",
-   "faction": "無所属の会",
-   "topics": [
-    "岐阜朝鮮学園による３市への多重申請の返還後に残る問題点について",
-    "ホームページ上での補助金一覧の公開による使途の見える化について",
-    "病児保育の市内実施と財政支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "中田としや",
-   "faction": "日本共産党",
-   "topics": [
-    "学校における補助教材に係る保護者負担軽減について",
-    "大垣駅南前地区市街地再開発事業について",
-    "身寄りのない高齢者等への支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "安藤よしひろ",
-   "faction": "大垣市議会自由民主党緑風会",
-   "topics": [
-    "市民の命を守る防災力の強化について",
-    "武道館東花ハス池の魅力発信と今後の取組について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "宮脇ちえ",
-   "faction": "市議会公明党",
-   "topics": [
-    "小さな命をつなぐ母乳バンクについて",
-    "激甚化する大雨災害に備える防災・減災対策について",
-    "次世代へつなぐ平和啓発の取組について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "長谷川つよし",
-   "faction": "緑風会",
-   "topics": [
-    "健康寿命延伸に向けた取組について",
-    "スマホ・ＳＮＳとともに生きる子どもたちのウエルビーイングについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "はんざわ多美",
-   "faction": "日本共産党",
-   "topics": [
-    "スイトピアセンターのリニューアルについて",
-    "地域公共交通計画の今後について",
-    "道路の陥没について",
-    "中学校の自閉症・情緒障がい特別支援学級と通級指導教室及び個別支援計画について",
-    "給食センターの有効活用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "本田ゆみこ",
-   "faction": "市民ネットワーク",
-   "topics": [
-    "福祉避難所について",
-    "図書館の在り方について",
-    "市民病院の経営について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "種田昌克",
-   "faction": "緑風会",
-   "topics": [
-    "防災資機材の更新と備蓄・受援拠点について",
-    "都市公園の整備と木陰を生かしたまちづくりについて",
-    "市民プールの安全確保について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "粥川加奈子",
-   "faction": "民主クラブ",
-   "topics": [
-    "井戸水利用者による下水道利用について",
-    "子どもを産み育てる男女のための支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "小原一喜",
-   "faction": "大垣の風",
-   "topics": [
-    "生活道路における交通安全対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "中田としや",
-   "faction": "日本共産党",
-   "topics": [
-    "中小企業支援について",
-    "学校における文化芸術の鑑賞・体験機会について",
-    "ＡＩ活用と情報セキュリティーについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "小田環",
-   "faction": "無所属の会",
-   "topics": [
-    "ＮＨＫ受信契約の未契約問題について",
-    "北朝鮮による拉致問題の啓発について",
-    "病児保育施設の市内拡充について",
-    "ハラスメント防止対策及びハラスメント防止条例の制定について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "長谷川つよし",
-   "faction": "緑風会",
-   "topics": [
-    "ゼロカーボンシティおおがきの推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "小原一喜",
-   "faction": "大垣の風",
-   "topics": [
-    "国勢調査の結果を踏まえた今後の市政について",
-    "電子投票の導入について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "はんざわ多美",
-   "faction": "日本共産党",
-   "topics": [
-    "高齢者・障がい者の地域公共交通の充実について",
-    "鶴見斎場のリニューアルと情報発信について",
-    "学校施設の利活用の今後について",
-    "スイトピアセンター利用アンケートの結果について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "安藤よしひろ",
-   "faction": "大垣市議会自由民主党緑風会",
-   "topics": [
-    "特定外来生物「クビアカツヤカミキリ」から市の緑を守る対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "種田昌克",
-   "faction": "緑風会",
-   "topics": [
-    "誰一人取り残さない避難者支援と地域防災力の向上について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "宮脇ちえ",
-   "faction": "市議会公明党",
-   "topics": [
-    "斎場施設の在り方に関する基本方針について",
-    "持続可能な自治会運営に向けた自治会長支援と情報共有について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "本田ゆみこ",
-   "faction": "市民ネットワーク",
-   "topics": [
-    "老人福祉センターの浴場運営について",
-    "新大垣城ホールについて",
-    "大垣駅南前地区市街地再開発事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "粥川加奈子",
-   "faction": "民主クラブ",
-   "topics": [
-    "介護支援ボランティア制度の導入について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "梅崎げんいち",
-   "faction": "市議会公明党",
-   "topics": [
-    "災害関連死を防ぐ災害リハビリテーションと地域リハビリテーションの充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
-   "sort_order": 11
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "小原一喜",
-   "role": "議員",
-   "faction": "大垣の風",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "宮脇ちえ",
-   "role": "議員",
-   "faction": "市議会公明党",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "本田ゆみこ",
-   "role": "議員",
-   "faction": "市民ネットワーク",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "安藤よしひろ",
-   "role": "議員",
-   "faction": "大垣市議会自由民主党緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "小田環",
-   "role": "議員",
-   "faction": "無所属の会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "種田昌克",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "梅崎げんいち",
-   "role": "議員",
-   "faction": "市議会公明党",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "はんざわ多美",
-   "role": "議員",
-   "faction": "日本共産党",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "不破光司",
-   "role": "副議長",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "近沢正",
-   "role": "議長",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "中田としや",
-   "role": "議員",
-   "faction": "日本共産党",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "空英明",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "関谷和彦",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 15,
-   "name": "長谷川つよし",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 16,
-   "name": "粥川加奈子",
-   "role": "議員",
-   "faction": "民主クラブ",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 17,
-   "name": "田中孝典",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 18,
-   "name": "日比野芳幸",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 19,
-   "name": "川上孝浩",
-   "role": "議員",
-   "faction": "自民クラブ",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 20,
-   "name": "岩井哲二",
-   "role": "議員",
-   "faction": "自民クラブ",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 21,
-   "name": "石川まさと",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  },
-  {
-   "seat_number": 22,
-   "name": "林新太郎",
-   "role": "議員",
-   "faction": "緑風会",
-   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-may-extra",
+      "name": "令和8年第2回（5月）臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-11",
+      "ends_on": "2026-05-13",
+      "status": "held",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "sort_order": 1,
+      "summary": "発議第1号（ごみ条例改正）は否決。副議長に葉狩拓也議員が当選しました。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年第3回（6月）定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": "2026-06-26",
+      "status": "held",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "sort_order": 2,
+      "summary": "23件を収録。一般質問は議会だよりからの転記待ちです。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第4回（9月）定例会",
+      "kind": "定例会",
+      "starts_on": "2026-08-19",
+      "ends_on": "2026-09-28",
+      "status": "held",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "sort_order": 3,
+      "summary": "令和7年度決算認定12件を含む45件を収録。一般質問は議会だより第229号からの転記待ちです。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第5回（12月）定例会",
+      "kind": "定例会",
+      "starts_on": "2026-11-24",
+      "ends_on": "2026-12-21",
+      "status": "held",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "sort_order": 4,
+      "summary": "提出議案17件（専決報告は6件を1件として収録）と一般質問13人を収録。議決結果は公式サイトで未公表です。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年第1回（3月）定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/index.html",
+      "sort_order": 5,
+      "summary": "開催予定です。資料は未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "tajimi-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "多治見市をごみの散らかっていないきれいなまちにする条例の一部を改正するについて",
+      "result": "否決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "tajimi-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "議第51号",
+      "kind": "議",
+      "title": "副議長辞職許可",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "tajimi-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "選第2号",
+      "kind": "選",
+      "title": "副議長選挙について",
+      "result": "葉狩拓也当選",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "tajimi-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議第52号",
+      "kind": "議",
+      "title": "常任委員の選任について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "tajimi-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "議第53号",
+      "kind": "議",
+      "title": "議会運営委員の選任について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "tajimi-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "選第3号",
+      "kind": "選",
+      "title": "東濃西部広域行政事務組合議会議員の選挙について",
+      "result": "亀井芳樹、黒川昭治当選",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "tajimi-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "議第54号",
+      "kind": "議",
+      "title": "多治見市監査委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "tajimi-r8-may-extra-08",
+      "session_id": "r8-may-extra",
+      "number_label": "承第2号",
+      "kind": "承",
+      "title": "専決処分の承認を求めるについて",
+      "result": "承認",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "tajimi-r8-may-extra-09",
+      "session_id": "r8-may-extra",
+      "number_label": "議決",
+      "kind": "議",
+      "title": "閉会中の継続審及び調査の申し出について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "tajimi-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議第73号",
+      "kind": "議",
+      "title": "多治見市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "tajimi-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第55号",
+      "kind": "議",
+      "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例を制定するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "tajimi-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議第56号",
+      "kind": "議",
+      "title": "多治見市情報通信技術を活用した行政の推進に関する条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "tajimi-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議第57号",
+      "kind": "議",
+      "title": "多治見市税条例等の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "tajimi-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第58号",
+      "kind": "議",
+      "title": "多治見市都市計画税条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "tajimi-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第59号",
+      "kind": "議",
+      "title": "多治見市介護保険条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "tajimi-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第60号",
+      "kind": "議",
+      "title": "多治見市地方活力向上地域における固定資産税の課税免除に関する条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "tajimi-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第61号",
+      "kind": "議",
+      "title": "多治見市産業文化センターの設置及び管理に関する条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "tajimi-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第62号",
+      "kind": "議",
+      "title": "多治見市陶磁器意匠研究所使用料及び手数料徴収条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "tajimi-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第63号",
+      "kind": "議",
+      "title": "多治見市消防団員等公務災害補償条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "tajimi-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第64号",
+      "kind": "議",
+      "title": "令和8年度多治見市一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "tajimi-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第65号",
+      "kind": "議",
+      "title": "令和8年度多治見市介護保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "tajimi-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第66号",
+      "kind": "議",
+      "title": "令和8年度多治見市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "tajimi-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第67号",
+      "kind": "議",
+      "title": "令和8年度多治見市下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "tajimi-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議第68号",
+      "kind": "議",
+      "title": "物品供給契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "tajimi-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議第69号",
+      "kind": "議",
+      "title": "物品供給契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "tajimi-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議第70号",
+      "kind": "議",
+      "title": "物品供給契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "tajimi-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議第71号",
+      "kind": "議",
+      "title": "物品供給契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "tajimi-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議第72号",
+      "kind": "議",
+      "title": "第8次多治見市総合計画基本計画を変更するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "tajimi-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議第74号",
+      "kind": "議",
+      "title": "令和8年度多治見市一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "tajimi-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議第75号",
+      "kind": "議",
+      "title": "財産の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "tajimi-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "発議第8号",
+      "kind": "発議",
+      "title": "多治見市議会の個人情報の保護に関する条例施行規程の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "tajimi-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "発議第9号",
+      "kind": "発議",
+      "title": "全てのケアラーを対象とした包括的な支援と法的枠組みの整備を求める意見書の提出について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "tajimi-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認",
+      "title": "令和7年度多治見市一般会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "tajimi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認",
+      "title": "令和7年度多治見市南姫財産区事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "tajimi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認",
+      "title": "令和7年度多治見市土地取得事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "tajimi-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認",
+      "title": "令和7年度多治見市駐車場事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "tajimi-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認",
+      "title": "令和7年度多治見市市営住宅敷金等特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "tajimi-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認",
+      "title": "令和7年度多治見市国民健康保険事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "tajimi-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "認",
+      "title": "令和7年度多治見市介護保険事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "tajimi-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "認",
+      "title": "令和7年度多治見市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "tajimi-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "認第9号",
+      "kind": "認",
+      "title": "令和7年度多治見市水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "tajimi-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第76号",
+      "kind": "議",
+      "title": "令和7年度多治見市水道事業会計利益の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "tajimi-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "認第10号",
+      "kind": "認",
+      "title": "令和7年度多治見市下水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "tajimi-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第77号",
+      "kind": "議",
+      "title": "令和7年度多治見市下水道事業会計利益の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "tajimi-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "認第11号",
+      "kind": "認",
+      "title": "令和7年度多治見市農業集落排水事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "tajimi-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第78号",
+      "kind": "議",
+      "title": "令和7年度多治見市農業集落排水事業会計利益の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "tajimi-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "認第12号",
+      "kind": "認",
+      "title": "令和7年度多治見市病院事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "tajimi-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第79号",
+      "kind": "議",
+      "title": "多治見市歳入等及び公の施設の利用料金の納入方法の特例を定める条例を制定するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "tajimi-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第80号",
+      "kind": "議",
+      "title": "多治見市印鑑条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "tajimi-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第81号",
+      "kind": "議",
+      "title": "多治見市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "tajimi-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第82号",
+      "kind": "議",
+      "title": "多治見市営住宅管理条例の一部を改正するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "tajimi-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第83号",
+      "kind": "議",
+      "title": "令和8年度多治見市一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "tajimi-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議第84号",
+      "kind": "議",
+      "title": "令和8年度多治見市国民健康保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "tajimi-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議第85号",
+      "kind": "議",
+      "title": "令和8年度多治見市介護保険事業特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "tajimi-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議第86号",
+      "kind": "議",
+      "title": "令和8年度多治見市下水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "tajimi-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議第87号",
+      "kind": "議",
+      "title": "令和8年度多治見市病院事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "tajimi-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "議第88号",
+      "kind": "議",
+      "title": "物品供給契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "tajimi-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "議第89号",
+      "kind": "議",
+      "title": "土地の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "tajimi-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "議第90号",
+      "kind": "議",
+      "title": "指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "tajimi-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "議第91号",
+      "kind": "議",
+      "title": "指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 28
+    },
+    {
+      "id": "tajimi-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "議第92号",
+      "kind": "議",
+      "title": "多治見市と中津川市との間の証明書の交付等に係る事務委託を廃止する協議について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 29
+    },
+    {
+      "id": "tajimi-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "議第93号",
+      "kind": "議",
+      "title": "多治見市と瑞浪市との間の証明書の交付等に係る事務委託を廃止する協議について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 30
+    },
+    {
+      "id": "tajimi-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "議第94号",
+      "kind": "議",
+      "title": "多治見市と恵那市との間の証明書の交付等に係る事務委託を廃止する協議について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 31
+    },
+    {
+      "id": "tajimi-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "議第95号",
+      "kind": "議",
+      "title": "多治見市と土岐市との間の証明書の交付等に係る事務委託を廃止する協議について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 32
+    },
+    {
+      "id": "tajimi-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "議第96号",
+      "kind": "議",
+      "title": "東濃西部広域行政事務組合の共同処理する事務の変更及びこれに伴う規約の変更に関する協議について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 33
+    },
+    {
+      "id": "tajimi-r8-september-34",
+      "session_id": "r8-september",
+      "number_label": "議第97号",
+      "kind": "議",
+      "title": "第8次多治見市総合計画基本計画を変更するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 34
+    },
+    {
+      "id": "tajimi-r8-september-35",
+      "session_id": "r8-september",
+      "number_label": "議第98号",
+      "kind": "議",
+      "title": "第8次多治見市総合計画基本計画を変更するについて",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 35
+    },
+    {
+      "id": "tajimi-r8-september-36",
+      "session_id": "r8-september",
+      "number_label": "議第99号",
+      "kind": "議",
+      "title": "多治見市教育委員会教育長の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 36
+    },
+    {
+      "id": "tajimi-r8-september-37",
+      "session_id": "r8-september",
+      "number_label": "議第100号",
+      "kind": "議",
+      "title": "多治見市教育委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 37
+    },
+    {
+      "id": "tajimi-r8-september-38",
+      "session_id": "r8-september",
+      "number_label": "議第101号",
+      "kind": "議",
+      "title": "多治見市固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 38
+    },
+    {
+      "id": "tajimi-r8-september-39",
+      "session_id": "r8-september",
+      "number_label": "議第102号",
+      "kind": "議",
+      "title": "多治見市公平委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 39
+    },
+    {
+      "id": "tajimi-r8-september-40",
+      "session_id": "r8-september",
+      "number_label": "議第103号",
+      "kind": "議",
+      "title": "多治見市子どもの権利擁護委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 40
+    },
+    {
+      "id": "tajimi-r8-september-41",
+      "session_id": "r8-september",
+      "number_label": "諮第1号",
+      "kind": "諮",
+      "title": "人権擁護委員候補者の推薦に関する意見について",
+      "result": "答申",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 41
+    },
+    {
+      "id": "tajimi-r8-september-42",
+      "session_id": "r8-september",
+      "number_label": "発議第10号",
+      "kind": "発議",
+      "title": "決算特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 42
+    },
+    {
+      "id": "tajimi-r8-september-43",
+      "session_id": "r8-september",
+      "number_label": "議第104号",
+      "kind": "議",
+      "title": "決算特別委員の選任について",
+      "result": "選任",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 43
+    },
+    {
+      "id": "tajimi-r8-september-44",
+      "session_id": "r8-september",
+      "number_label": "発議第11号",
+      "kind": "発議",
+      "title": "ドナーミルクの利用拡大を求める意見書の提出について",
+      "result": "原案可決",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 44
+    },
+    {
+      "id": "tajimi-r8-september-45",
+      "session_id": "r8-september",
+      "number_label": "議決",
+      "kind": "議",
+      "title": "閉会中の継続調査の申し出について",
+      "result": "決定",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html",
+      "source_is_pdf": false,
+      "sort_order": 45
+    },
+    {
+      "id": "tajimi-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "専決報告",
+      "kind": "専決報告",
+      "title": "専決処分の報告について（6件）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "tajimi-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市常勤の特別職職員の給与に関する条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "tajimi-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市職員の給与に関する条例等の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "tajimi-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市職員退職手当に関する条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "tajimi-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市健全な財政に関する条例等の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "tajimi-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市手数料条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "tajimi-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市福祉医療費の助成に関する条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "tajimi-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "tajimi-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市営住宅管理条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "tajimi-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市火災予防条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "tajimi-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市下水道条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "tajimi-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "条例",
+      "kind": "条例",
+      "title": "多治見市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正するについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "tajimi-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "予算",
+      "kind": "予算",
+      "title": "令和8年度多治見市一般会計補正予算（第4号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "tajimi-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "予算",
+      "kind": "予算",
+      "title": "令和8年度多治見市国民健康保険事業特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "tajimi-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "予算",
+      "kind": "予算",
+      "title": "令和8年度多治見市介護保険事業特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "tajimi-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "予算",
+      "kind": "予算",
+      "title": "令和8年度多治見市下水道事業会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "tajimi-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "予算",
+      "kind": "予算",
+      "title": "令和8年度多治見市一般会計補正予算（第5号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "tajimi-r8-may-extra-01",
+      "level": "normal",
+      "summary": "「多治見市をごみの散らかっていないきれいなまちにする条例の一部を改正するについて」は、令和8年第2回（5月）臨時会の公式資料に発議第1号として掲載されています。結果は「否決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市をごみの散らかっていないきれいなまちにする条例の一部を改正するについて」は、令和8年第2回（5月）臨時会の公式資料に発議第1号として掲載されています。結果は「否決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-02",
+      "level": "normal",
+      "summary": "「副議長辞職許可」は、令和8年第2回（5月）臨時会の公式資料に議第51号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「副議長辞職許可」は、令和8年第2回（5月）臨時会の公式資料に議第51号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-03",
+      "level": "normal",
+      "summary": "「副議長選挙について」は、令和8年第2回（5月）臨時会の公式資料に選第2号として掲載されています。結果は「葉狩拓也当選」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「副議長選挙について」は、令和8年第2回（5月）臨時会の公式資料に選第2号として掲載されています。結果は「葉狩拓也当選」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-04",
+      "level": "normal",
+      "summary": "「常任委員の選任について」は、令和8年第2回（5月）臨時会の公式資料に議第52号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「常任委員の選任について」は、令和8年第2回（5月）臨時会の公式資料に議第52号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-05",
+      "level": "normal",
+      "summary": "「議会運営委員の選任について」は、令和8年第2回（5月）臨時会の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「議会運営委員の選任について」は、令和8年第2回（5月）臨時会の公式資料に議第53号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-06",
+      "level": "normal",
+      "summary": "「東濃西部広域行政事務組合議会議員の選挙について」は、令和8年第2回（5月）臨時会の公式資料に選第3号として掲載されています。結果は「亀井芳樹、黒川昭治当選」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「東濃西部広域行政事務組合議会議員の選挙について」は、令和8年第2回（5月）臨時会の公式資料に選第3号として掲載されています。結果は「亀井芳樹、黒川昭治当選」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-07",
+      "level": "normal",
+      "summary": "「多治見市監査委員の選任について」は、令和8年第2回（5月）臨時会の公式資料に議第54号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市監査委員の選任について」は、令和8年第2回（5月）臨時会の公式資料に議第54号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-08",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めるについて」は、令和8年第2回（5月）臨時会の公式資料に承第2号として掲載されています。結果は「承認」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めるについて」は、令和8年第2回（5月）臨時会の公式資料に承第2号として掲載されています。結果は「承認」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-may-extra-09",
+      "level": "normal",
+      "summary": "「閉会中の継続審及び調査の申し出について」は、令和8年第2回（5月）臨時会の公式資料に議決として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「閉会中の継続審及び調査の申し出について」は、令和8年第2回（5月）臨時会の公式資料に議決として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8rinjikaigiketukekka.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-01",
+      "level": "normal",
+      "summary": "「多治見市農業委員会委員の任命について」は、令和8年第3回（6月）定例会の公式資料に議第73号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市農業委員会委員の任命について」は、令和8年第3回（6月）定例会の公式資料に議第73号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-02",
+      "level": "normal",
+      "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例を制定するについて」は、令和8年第3回（6月）定例会の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例を制定するについて」は、令和8年第3回（6月）定例会の公式資料に議第55号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-03",
+      "level": "normal",
+      "summary": "「多治見市情報通信技術を活用した行政の推進に関する条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市情報通信技術を活用した行政の推進に関する条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第56号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-04",
+      "level": "normal",
+      "summary": "「多治見市税条例等の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第57号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市税条例等の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第57号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-05",
+      "level": "normal",
+      "summary": "「多治見市都市計画税条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第58号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市都市計画税条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第58号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-06",
+      "level": "normal",
+      "summary": "「多治見市介護保険条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第59号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市介護保険条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第59号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-07",
+      "level": "normal",
+      "summary": "「多治見市地方活力向上地域における固定資産税の課税免除に関する条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市地方活力向上地域における固定資産税の課税免除に関する条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第60号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-08",
+      "level": "normal",
+      "summary": "「多治見市産業文化センターの設置及び管理に関する条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市産業文化センターの設置及び管理に関する条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第61号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-09",
+      "level": "normal",
+      "summary": "「多治見市陶磁器意匠研究所使用料及び手数料徴収条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市陶磁器意匠研究所使用料及び手数料徴収条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第62号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-10",
+      "level": "normal",
+      "summary": "「多治見市消防団員等公務災害補償条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市消防団員等公務災害補償条例の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に議第63号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-11",
+      "level": "normal",
+      "summary": "「令和8年度多治見市一般会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市一般会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第64号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-12",
+      "level": "normal",
+      "summary": "「令和8年度多治見市介護保険事業特別会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市介護保険事業特別会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第65号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-13",
+      "level": "normal",
+      "summary": "「令和8年度多治見市後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市後期高齢者医療特別会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第66号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-14",
+      "level": "normal",
+      "summary": "「令和8年度多治見市下水道事業会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市下水道事業会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に議第67号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-15",
+      "level": "normal",
+      "summary": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第68号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-16",
+      "level": "normal",
+      "summary": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第69号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-17",
+      "level": "normal",
+      "summary": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第70号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-18",
+      "level": "normal",
+      "summary": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「物品供給契約の締結について」は、令和8年第3回（6月）定例会の公式資料に議第71号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-19",
+      "level": "normal",
+      "summary": "「第8次多治見市総合計画基本計画を変更するについて」は、令和8年第3回（6月）定例会の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「第8次多治見市総合計画基本計画を変更するについて」は、令和8年第3回（6月）定例会の公式資料に議第72号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-20",
+      "level": "normal",
+      "summary": "「令和8年度多治見市一般会計補正予算（第2号）」は、令和8年第3回（6月）定例会の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市一般会計補正予算（第2号）」は、令和8年第3回（6月）定例会の公式資料に議第74号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-21",
+      "level": "normal",
+      "summary": "「財産の処分について」は、令和8年第3回（6月）定例会の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「財産の処分について」は、令和8年第3回（6月）定例会の公式資料に議第75号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-22",
+      "level": "normal",
+      "summary": "「多治見市議会の個人情報の保護に関する条例施行規程の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に発議第8号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市議会の個人情報の保護に関する条例施行規程の一部を改正するについて」は、令和8年第3回（6月）定例会の公式資料に発議第8号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-june-23",
+      "level": "normal",
+      "summary": "「全てのケアラーを対象とした包括的な支援と法的枠組みの整備を求める意見書の提出について」は、令和8年第3回（6月）定例会の公式資料に発議第9号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「全てのケアラーを対象とした包括的な支援と法的枠組みの整備を求める意見書の提出について」は、令和8年第3回（6月）定例会の公式資料に発議第9号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/175/r8_6gatuteireikaigiketukekkaitirannn.pdf"
+    },
+    {
+      "bill_id": "tajimi-r8-september-01",
+      "level": "normal",
+      "summary": "「令和7年度多治見市一般会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市一般会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-02",
+      "level": "normal",
+      "summary": "「令和7年度多治見市南姫財産区事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市南姫財産区事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-03",
+      "level": "normal",
+      "summary": "「令和7年度多治見市土地取得事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市土地取得事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-04",
+      "level": "normal",
+      "summary": "「令和7年度多治見市駐車場事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市駐車場事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-05",
+      "level": "normal",
+      "summary": "「令和7年度多治見市市営住宅敷金等特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市市営住宅敷金等特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-06",
+      "level": "normal",
+      "summary": "「令和7年度多治見市国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-07",
+      "level": "normal",
+      "summary": "「令和7年度多治見市介護保険事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市介護保険事業特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-08",
+      "level": "normal",
+      "summary": "「令和7年度多治見市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-09",
+      "level": "normal",
+      "summary": "「令和7年度多治見市水道事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市水道事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-10",
+      "level": "normal",
+      "summary": "「令和7年度多治見市水道事業会計利益の処分について」は、令和8年第4回（9月）定例会の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市水道事業会計利益の処分について」は、令和8年第4回（9月）定例会の公式資料に議第76号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-11",
+      "level": "normal",
+      "summary": "「令和7年度多治見市下水道事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市下水道事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-12",
+      "level": "normal",
+      "summary": "「令和7年度多治見市下水道事業会計利益の処分について」は、令和8年第4回（9月）定例会の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市下水道事業会計利益の処分について」は、令和8年第4回（9月）定例会の公式資料に議第77号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-13",
+      "level": "normal",
+      "summary": "「令和7年度多治見市農業集落排水事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市農業集落排水事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-14",
+      "level": "normal",
+      "summary": "「令和7年度多治見市農業集落排水事業会計利益の処分について」は、令和8年第4回（9月）定例会の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市農業集落排水事業会計利益の処分について」は、令和8年第4回（9月）定例会の公式資料に議第78号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-15",
+      "level": "normal",
+      "summary": "「令和7年度多治見市病院事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和7年度多治見市病院事業会計決算の認定について」は、令和8年第4回（9月）定例会の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-16",
+      "level": "normal",
+      "summary": "「多治見市歳入等及び公の施設の利用料金の納入方法の特例を定める条例を制定するについて」は、令和8年第4回（9月）定例会の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市歳入等及び公の施設の利用料金の納入方法の特例を定める条例を制定するについて」は、令和8年第4回（9月）定例会の公式資料に議第79号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-17",
+      "level": "normal",
+      "summary": "「多治見市印鑑条例の一部を改正するについて」は、令和8年第4回（9月）定例会の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市印鑑条例の一部を改正するについて」は、令和8年第4回（9月）定例会の公式資料に議第80号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-18",
+      "level": "normal",
+      "summary": "「多治見市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正するについて」は、令和8年第4回（9月）定例会の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正するについて」は、令和8年第4回（9月）定例会の公式資料に議第81号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-19",
+      "level": "normal",
+      "summary": "「多治見市営住宅管理条例の一部を改正するについて」は、令和8年第4回（9月）定例会の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市営住宅管理条例の一部を改正するについて」は、令和8年第4回（9月）定例会の公式資料に議第82号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-20",
+      "level": "normal",
+      "summary": "「令和8年度多治見市一般会計補正予算（第3号）」は、令和8年第4回（9月）定例会の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市一般会計補正予算（第3号）」は、令和8年第4回（9月）定例会の公式資料に議第83号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-21",
+      "level": "normal",
+      "summary": "「令和8年度多治見市国民健康保険事業特別会計補正予算（第2号）」は、令和8年第4回（9月）定例会の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市国民健康保険事業特別会計補正予算（第2号）」は、令和8年第4回（9月）定例会の公式資料に議第84号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-22",
+      "level": "normal",
+      "summary": "「令和8年度多治見市介護保険事業特別会計補正予算（第3号）」は、令和8年第4回（9月）定例会の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市介護保険事業特別会計補正予算（第3号）」は、令和8年第4回（9月）定例会の公式資料に議第85号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-23",
+      "level": "normal",
+      "summary": "「令和8年度多治見市下水道事業会計補正予算（第2号）」は、令和8年第4回（9月）定例会の公式資料に議第86号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市下水道事業会計補正予算（第2号）」は、令和8年第4回（9月）定例会の公式資料に議第86号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-24",
+      "level": "normal",
+      "summary": "「令和8年度多治見市病院事業会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に議第87号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市病院事業会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に議第87号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-25",
+      "level": "normal",
+      "summary": "「物品供給契約の締結について」は、令和8年第4回（9月）定例会の公式資料に議第88号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「物品供給契約の締結について」は、令和8年第4回（9月）定例会の公式資料に議第88号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-26",
+      "level": "normal",
+      "summary": "「土地の処分について」は、令和8年第4回（9月）定例会の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「土地の処分について」は、令和8年第4回（9月）定例会の公式資料に議第89号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-27",
+      "level": "normal",
+      "summary": "「指定管理者の指定について」は、令和8年第4回（9月）定例会の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「指定管理者の指定について」は、令和8年第4回（9月）定例会の公式資料に議第90号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-28",
+      "level": "normal",
+      "summary": "「指定管理者の指定について」は、令和8年第4回（9月）定例会の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「指定管理者の指定について」は、令和8年第4回（9月）定例会の公式資料に議第91号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-29",
+      "level": "normal",
+      "summary": "「多治見市と中津川市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第92号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市と中津川市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第92号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-30",
+      "level": "normal",
+      "summary": "「多治見市と瑞浪市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第93号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市と瑞浪市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第93号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-31",
+      "level": "normal",
+      "summary": "「多治見市と恵那市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第94号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市と恵那市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第94号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-32",
+      "level": "normal",
+      "summary": "「多治見市と土岐市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第95号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市と土岐市との間の証明書の交付等に係る事務委託を廃止する協議について」は、令和8年第4回（9月）定例会の公式資料に議第95号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-33",
+      "level": "normal",
+      "summary": "「東濃西部広域行政事務組合の共同処理する事務の変更及びこれに伴う規約の変更に関する協議について」は、令和8年第4回（9月）定例会の公式資料に議第96号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「東濃西部広域行政事務組合の共同処理する事務の変更及びこれに伴う規約の変更に関する協議について」は、令和8年第4回（9月）定例会の公式資料に議第96号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-34",
+      "level": "normal",
+      "summary": "「第8次多治見市総合計画基本計画を変更するについて」は、令和8年第4回（9月）定例会の公式資料に議第97号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「第8次多治見市総合計画基本計画を変更するについて」は、令和8年第4回（9月）定例会の公式資料に議第97号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-35",
+      "level": "normal",
+      "summary": "「第8次多治見市総合計画基本計画を変更するについて」は、令和8年第4回（9月）定例会の公式資料に議第98号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「第8次多治見市総合計画基本計画を変更するについて」は、令和8年第4回（9月）定例会の公式資料に議第98号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-36",
+      "level": "normal",
+      "summary": "「多治見市教育委員会教育長の任命について」は、令和8年第4回（9月）定例会の公式資料に議第99号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市教育委員会教育長の任命について」は、令和8年第4回（9月）定例会の公式資料に議第99号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-37",
+      "level": "normal",
+      "summary": "「多治見市教育委員会委員の任命について」は、令和8年第4回（9月）定例会の公式資料に議第100号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市教育委員会委員の任命について」は、令和8年第4回（9月）定例会の公式資料に議第100号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-38",
+      "level": "normal",
+      "summary": "「多治見市固定資産評価審査委員会委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第101号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市固定資産評価審査委員会委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第101号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-39",
+      "level": "normal",
+      "summary": "「多治見市公平委員会委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第102号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市公平委員会委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第102号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-40",
+      "level": "normal",
+      "summary": "「多治見市子どもの権利擁護委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第103号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市子どもの権利擁護委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第103号として掲載されています。結果は「同意」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-41",
+      "level": "normal",
+      "summary": "「人権擁護委員候補者の推薦に関する意見について」は、令和8年第4回（9月）定例会の公式資料に諮第1号として掲載されています。結果は「答申」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦に関する意見について」は、令和8年第4回（9月）定例会の公式資料に諮第1号として掲載されています。結果は「答申」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-42",
+      "level": "normal",
+      "summary": "「決算特別委員会の設置について」は、令和8年第4回（9月）定例会の公式資料に発議第10号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「決算特別委員会の設置について」は、令和8年第4回（9月）定例会の公式資料に発議第10号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-43",
+      "level": "normal",
+      "summary": "「決算特別委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第104号として掲載されています。結果は「選任」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「決算特別委員の選任について」は、令和8年第4回（9月）定例会の公式資料に議第104号として掲載されています。結果は「選任」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-44",
+      "level": "normal",
+      "summary": "「ドナーミルクの利用拡大を求める意見書の提出について」は、令和8年第4回（9月）定例会の公式資料に発議第11号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「ドナーミルクの利用拡大を求める意見書の提出について」は、令和8年第4回（9月）定例会の公式資料に発議第11号として掲載されています。結果は「原案可決」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-september-45",
+      "level": "normal",
+      "summary": "「閉会中の継続調査の申し出について」は、令和8年第4回（9月）定例会の公式資料に議決として掲載されています。結果は「決定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「閉会中の継続調査の申し出について」は、令和8年第4回（9月）定例会の公式資料に議決として掲載されています。結果は「決定」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008175.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-01",
+      "level": "normal",
+      "summary": "「専決処分の報告について（6件）」は、令和8年第5回（12月）定例会の公式資料に専決報告として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（6件）」は、令和8年第5回（12月）定例会の公式資料に専決報告として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-02",
+      "level": "normal",
+      "summary": "「多治見市常勤の特別職職員の給与に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市常勤の特別職職員の給与に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-03",
+      "level": "normal",
+      "summary": "「多治見市職員の給与に関する条例等の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市職員の給与に関する条例等の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-04",
+      "level": "normal",
+      "summary": "「多治見市職員退職手当に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市職員退職手当に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-05",
+      "level": "normal",
+      "summary": "「多治見市健全な財政に関する条例等の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市健全な財政に関する条例等の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-06",
+      "level": "normal",
+      "summary": "「多治見市手数料条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市手数料条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-07",
+      "level": "normal",
+      "summary": "「多治見市福祉医療費の助成に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市福祉医療費の助成に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-08",
+      "level": "normal",
+      "summary": "「多治見市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-09",
+      "level": "normal",
+      "summary": "「多治見市営住宅管理条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市営住宅管理条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-10",
+      "level": "normal",
+      "summary": "「多治見市火災予防条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市火災予防条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-11",
+      "level": "normal",
+      "summary": "「多治見市下水道条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市下水道条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-12",
+      "level": "normal",
+      "summary": "「多治見市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「多治見市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正するについて」は、令和8年第5回（12月）定例会の公式資料に条例として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-13",
+      "level": "normal",
+      "summary": "「令和8年度多治見市一般会計補正予算（第4号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市一般会計補正予算（第4号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-14",
+      "level": "normal",
+      "summary": "「令和8年度多治見市国民健康保険事業特別会計補正予算（第2号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市国民健康保険事業特別会計補正予算（第2号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-15",
+      "level": "normal",
+      "summary": "「令和8年度多治見市介護保険事業特別会計補正予算（第3号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市介護保険事業特別会計補正予算（第3号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-16",
+      "level": "normal",
+      "summary": "「令和8年度多治見市下水道事業会計補正予算（第3号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市下水道事業会計補正予算（第3号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    },
+    {
+      "bill_id": "tajimi-r8-december-17",
+      "level": "normal",
+      "summary": "「令和8年度多治見市一般会計補正予算（第5号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "body": "「令和8年度多治見市一般会計補正予算（第5号）」は、令和8年第5回（12月）定例会の公式資料に予算として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（多治見市公式ホームページ市議会ページ）に基づきます。",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008173.html"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-december",
+      "member_name": "嶋内九一",
+      "faction": "自民クラブ",
+      "topics": [
+        "多治見市の将来について 髙木市長に問う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "成田康弘",
+      "faction": null,
+      "topics": [
+        "関連死防止に向けた避難所環境の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "獅子野真人",
+      "faction": null,
+      "topics": [
+        "本庁舎跡地の利活用"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "三輪寿子",
+      "faction": null,
+      "topics": [
+        "保育園のICT導入について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "亀井芳樹",
+      "faction": null,
+      "topics": [
+        "生成AI時代の教育〜今必要な学びとは？〜"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "井上あけみ",
+      "faction": null,
+      "topics": [
+        "盛り土工事への当市の対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "片山竜美",
+      "faction": null,
+      "topics": [
+        "受援計画をより実効性のあるものに！"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "寺島芳枝",
+      "faction": null,
+      "topics": [
+        "医療的ケア児・者等への切れ目ない支援について",
+        "命を守るがん教育の推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "柴田雅也",
+      "faction": null,
+      "topics": [
+        "ふるさと納税の戦略的活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "石田浩司",
+      "faction": null,
+      "topics": [
+        "快適な交通環境の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "若尾敏之",
+      "faction": null,
+      "topics": [
+        "土岐川の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "玉置真一",
+      "faction": null,
+      "topics": [
+        "たじみの自然展について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "林美行",
+      "faction": null,
+      "topics": [
+        "今後の街づくりと財政、そして新本庁舎",
+        "多治見市の都市計画における課題"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008172/1008174.html",
+      "sort_order": 13
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "獅子野真人",
+      "role": null,
+      "faction": "新生自民",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "亀井芳樹",
+      "role": null,
+      "faction": "新生自民",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "葉狩拓也",
+      "role": "副議長",
+      "faction": "新生自民",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "黒川昭治",
+      "role": null,
+      "faction": "オールたじみ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "成田康弘",
+      "role": null,
+      "faction": "オールたじみ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "加藤智章",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "片山竜美",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "玉置真一",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "城處裕二",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "奥村孝宏",
+      "role": null,
+      "faction": "オールたじみ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "寺島芳枝",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "柴田雅也",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "若尾敏之",
+      "role": null,
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "三輪寿子",
+      "role": null,
+      "faction": "日本共産党",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 17,
+      "name": "林美行",
+      "role": null,
+      "faction": "共生",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 18,
+      "name": "仙石三喜男",
+      "role": "議長",
+      "faction": "市民の会",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 19,
+      "name": "井上あけみ",
+      "role": null,
+      "faction": "市民ネットワーク",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 20,
+      "name": "石田浩司",
+      "role": null,
+      "faction": "オールたじみ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    },
+    {
+      "seat_number": 21,
+      "name": "嶋内九一",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+    }
+  ]
 }
