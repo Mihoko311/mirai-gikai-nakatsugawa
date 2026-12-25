@@ -7,7 +7,7 @@ const seed = JSON.parse(
 );
 
 // 件数は自治体・年度で変わるため固定値では検証しない。
-// seed差し替え担当が関市データ投入時に件数をここへ明記してもよい。
+// seed差し替え担当が中津川市データ投入時に件数をここへ明記してもよい。
 test("seed has sessions, bills, general questions and councilors", () => {
   assert.ok(seed.sessions.length >= 1);
   assert.ok(seed.bills.length >= 1);
@@ -22,7 +22,7 @@ test("seed has sessions, bills, general questions and councilors", () => {
 
 test("every record has an official source URL and worded result", () => {
   for (const b of seed.bills) {
-    // 関市議会公式サイト（www.city.seki.lg.jp）の資料のみを根拠にする。
+    // 中津川市議会公式サイト（www.city.nakatsugawa.lg.jp）の資料のみを根拠にする。
     assert.match(b.source_url, /^https?:\/\//);
     assert.ok(b.result && b.result !== "ー" && b.result !== "-");
     assert.ok(b.id && b.title && b.number_label);
