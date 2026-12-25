@@ -1,2910 +1,1620 @@
 {
-  "sessions": [
-    {
-      "id": "r8-may-extra",
-      "name": "令和8年第2回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-14",
-      "ends_on": "2026-05-14",
-      "status": "held",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r805sanpi.pdf",
-      "sort_order": 1,
-      "summary": "専決処分の承認と監査委員選任の同意など、公式資料で確認できた9件を収録。"
-    },
-    {
-      "id": "r8-june",
-      "name": "令和8年第3回（6月）定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-11",
-      "ends_on": "2026-06-29",
-      "status": "held",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "sort_order": 2,
-      "summary": "補正予算・条例・人事などの議案、請願1件（不採択）、議員提出意見書、報告・選挙等、公式資料で確認できた23件を収録。一般質問は公式一覧を確認できず未収録。"
-    },
-    {
-      "id": "r8-sep",
-      "name": "令和8年第4回（9月）定例会",
-      "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-25",
-      "status": "held",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "sort_order": 3,
-      "summary": "補正予算・条例・決算認定など賛否表掲載の28件を収録。議決結果・報告一覧の報告等と一般質問は未確認のため未収録。"
-    },
-    {
-      "id": "r8-nov",
-      "name": "令和8年第5回（11月）定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-26",
-      "ends_on": "2026-12-14",
-      "status": "held",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "sort_order": 4,
-      "summary": "補正予算・指定管理者の指定・条例・議員提出議案など賛否表掲載の84件を収録。意見書2件が否決。報告等と一般質問は未確認のため未収録。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009426/1009430/1009433.html",
-      "sort_order": 5,
-      "summary": "開催予定。日程・議案等は公式資料で未確認のため、資料は収録していません。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "gifu-r8-may-extra-001",
-      "session_id": "r8-may-extra",
-      "number_label": "報第6号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について（岐阜市税条例等の一部を改正する条例制定について）",
-      "result": "承認",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r805sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "gifu-r8-may-extra-002",
-      "session_id": "r8-may-extra",
-      "number_label": "第49号議案",
-      "kind": "議案",
-      "title": "監査委員選任の同意方について",
-      "result": "同意",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r805sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "gifu-r8-may-extra-003",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙等",
-      "kind": "選挙等",
-      "title": "常任委員会委員及び議会運営委員会委員の選任",
-      "result": "選任",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "gifu-r8-may-extra-004",
-      "session_id": "r8-may-extra",
-      "number_label": "選挙等",
-      "kind": "選挙等",
-      "title": "岐阜県後期高齢者医療広域連合議会議員の選挙",
-      "result": "当選",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "gifu-r8-may-extra-005",
-      "session_id": "r8-may-extra",
-      "number_label": "報告等",
-      "kind": "報告",
-      "title": "各常任委員会、議会運営委員会の委員長及び副委員長の互選結果",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "gifu-r8-may-extra-006",
-      "session_id": "r8-may-extra",
-      "number_label": "報第7号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "gifu-r8-may-extra-007",
-      "session_id": "r8-may-extra",
-      "number_label": "報告等",
-      "kind": "報告",
-      "title": "例月現金出納検査結果報告書（令和8年1月分～令和8年2月分）",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "gifu-r8-may-extra-008",
-      "session_id": "r8-may-extra",
-      "number_label": "報告等",
-      "kind": "報告",
-      "title": "監査結果報告書（定期監査及び行政監査・子ども未来部・教育委員会）",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "gifu-r8-may-extra-009",
-      "session_id": "r8-may-extra",
-      "number_label": "報告等",
-      "kind": "報告",
-      "title": "工事監査結果報告書（令和7年度分・急傾斜地崩壊対策工事）",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "gifu-r8-june-001",
-      "session_id": "r8-june",
-      "number_label": "第50号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市一般会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "gifu-r8-june-002",
-      "session_id": "r8-june",
-      "number_label": "第51号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市土地区画整理事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "gifu-r8-june-003",
-      "session_id": "r8-june",
-      "number_label": "第52号議案",
-      "kind": "議案",
-      "title": "岐阜市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について（厚生）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "gifu-r8-june-004",
-      "session_id": "r8-june",
-      "number_label": "第53号議案",
-      "kind": "議案",
-      "title": "岐阜市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について（文教）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "gifu-r8-june-005",
-      "session_id": "r8-june",
-      "number_label": "第54号議案",
-      "kind": "議案",
-      "title": "岐阜市税条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "gifu-r8-june-006",
-      "session_id": "r8-june",
-      "number_label": "第55号議案",
-      "kind": "議案",
-      "title": "岐阜市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "gifu-r8-june-007",
-      "session_id": "r8-june",
-      "number_label": "第56号議案",
-      "kind": "議案",
-      "title": "岐阜市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "gifu-r8-june-008",
-      "session_id": "r8-june",
-      "number_label": "第57号議案",
-      "kind": "議案",
-      "title": "岐阜市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "gifu-r8-june-009",
-      "session_id": "r8-june",
-      "number_label": "第58号議案",
-      "kind": "議案",
-      "title": "財産の取得について（水槽付消防ポンプ自動車）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "gifu-r8-june-010",
-      "session_id": "r8-june",
-      "number_label": "第59号議案",
-      "kind": "議案",
-      "title": "財産の取得について（高規格救急車）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "gifu-r8-june-011",
-      "session_id": "r8-june",
-      "number_label": "第60号議案",
-      "kind": "議案",
-      "title": "町の区域の変更について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "gifu-r8-june-012",
-      "session_id": "r8-june",
-      "number_label": "第61号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市下水道事業会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "gifu-r8-june-013",
-      "session_id": "r8-june",
-      "number_label": "第62号議案",
-      "kind": "議案",
-      "title": "岐阜市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "gifu-r8-june-014",
-      "session_id": "r8-june",
-      "number_label": "第63号議案",
-      "kind": "議案",
-      "title": "農業委員会委員任命の同意方について",
-      "result": "同意",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "gifu-r8-june-015",
-      "session_id": "r8-june",
-      "number_label": "第64号議案",
-      "kind": "議案",
-      "title": "岐阜市名誉市民の推挙について",
-      "result": "同意",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "gifu-r8-june-016",
-      "session_id": "r8-june",
-      "number_label": "請願第2号",
-      "kind": "請願",
-      "title": "「マイナンバーカードの取得いかんにかかわらず、全ての岐阜市民に国からの物価高騰対策費の支給を求める」請願",
-      "result": "不採択",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "gifu-r8-june-017",
-      "session_id": "r8-june",
-      "number_label": "市議第4号議案",
-      "kind": "議員提出議案",
-      "title": "自衛隊員の処遇改善及び退職自衛官の再就職促進に関する意見書",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "gifu-r8-june-018",
-      "session_id": "r8-june",
-      "number_label": "選挙等",
-      "kind": "選挙等",
-      "title": "岐阜県後期高齢者医療広域連合議会議員の補欠選挙",
-      "result": "当選",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "gifu-r8-june-019",
-      "session_id": "r8-june",
-      "number_label": "選挙等",
-      "kind": "選挙等",
-      "title": "木曽川右岸地帯水防事務組合議会議員の選挙",
-      "result": "当選",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "gifu-r8-june-020",
-      "session_id": "r8-june",
-      "number_label": "報第8号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "gifu-r8-june-021",
-      "session_id": "r8-june",
-      "number_label": "報第9号",
-      "kind": "報告",
-      "title": "繰越計算書の報告について（令和7年度岐阜市一般会計繰越計算書及び令和7年度岐阜市土地区画整理事業特別会計繰越計算書）",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "gifu-r8-june-022",
-      "session_id": "r8-june",
-      "number_label": "報第10号",
-      "kind": "報告",
-      "title": "繰越計算書の報告について（令和7年度岐阜市水道事業会計繰越計算書及び令和7年度岐阜市下水道事業会計繰越計算書）",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "gifu-r8-june-023",
-      "session_id": "r8-june",
-      "number_label": "報告等",
-      "kind": "報告",
-      "title": "例月現金出納検査結果報告書（一般会計、特別会計及び基金（令和8年3月分）・公営企業会計（令和8年3月分（1次検査分）））",
-      "result": "報告",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "gifu-r8-sep-001",
-      "session_id": "r8-sep",
-      "number_label": "報第11号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について（令和8年度岐阜市一般会計補正予算（第2号））",
-      "result": "承認",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "gifu-r8-sep-002",
-      "session_id": "r8-sep",
-      "number_label": "第65号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市一般会計補正予算（第3号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "gifu-r8-sep-003",
-      "session_id": "r8-sep",
-      "number_label": "第66号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市競輪事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "gifu-r8-sep-004",
-      "session_id": "r8-sep",
-      "number_label": "第67号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市介護保険事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "gifu-r8-sep-005",
-      "session_id": "r8-sep",
-      "number_label": "第68号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市国民健康保険事業特別会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "gifu-r8-sep-006",
-      "session_id": "r8-sep",
-      "number_label": "第69号議案",
-      "kind": "議案",
-      "title": "岐阜市税条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "gifu-r8-sep-007",
-      "session_id": "r8-sep",
-      "number_label": "第70号議案",
-      "kind": "議案",
-      "title": "岐阜市手数料徴収条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "gifu-r8-sep-008",
-      "session_id": "r8-sep",
-      "number_label": "第71号議案",
-      "kind": "議案",
-      "title": "岐阜市印鑑条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "gifu-r8-sep-009",
-      "session_id": "r8-sep",
-      "number_label": "第72号議案",
-      "kind": "議案",
-      "title": "岐阜市指定通所支援の事業等の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "gifu-r8-sep-010",
-      "session_id": "r8-sep",
-      "number_label": "第73号議案",
-      "kind": "議案",
-      "title": "岐阜市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "gifu-r8-sep-011",
-      "session_id": "r8-sep",
-      "number_label": "第74号議案",
-      "kind": "議案",
-      "title": "岐阜市斎場条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "gifu-r8-sep-012",
-      "session_id": "r8-sep",
-      "number_label": "第75号議案",
-      "kind": "議案",
-      "title": "岐阜市勤労会館条例を廃止する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "gifu-r8-sep-013",
-      "session_id": "r8-sep",
-      "number_label": "第76号議案",
-      "kind": "議案",
-      "title": "岐阜市勤労者ふれあいセンター条例を廃止する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "gifu-r8-sep-014",
-      "session_id": "r8-sep",
-      "number_label": "第77号議案",
-      "kind": "議案",
-      "title": "岐阜市景観条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "gifu-r8-sep-015",
-      "session_id": "r8-sep",
-      "number_label": "第78号議案",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（藍川小学校校舎解体工事）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "gifu-r8-sep-016",
-      "session_id": "r8-sep",
-      "number_label": "第79号議案",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（藍川東中学校校舎解体工事）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "gifu-r8-sep-017",
-      "session_id": "r8-sep",
-      "number_label": "第80号議案",
-      "kind": "議案",
-      "title": "財産の取得について（梯子車）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "gifu-r8-sep-018",
-      "session_id": "r8-sep",
-      "number_label": "第81号議案",
-      "kind": "議案",
-      "title": "和解及び損害賠償の額を定めることについて（農業用施設管理瑕疵による原動機付自転車転倒事故）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "gifu-r8-sep-019",
-      "session_id": "r8-sep",
-      "number_label": "第82号議案",
-      "kind": "議案",
-      "title": "市道路線の認定及び廃止について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "gifu-r8-sep-020",
-      "session_id": "r8-sep",
-      "number_label": "第83号議案",
-      "kind": "議案",
-      "title": "令和7年度岐阜市一般会計、特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "gifu-r8-sep-021",
-      "session_id": "r8-sep",
-      "number_label": "第84号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市病院事業会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "gifu-r8-sep-022",
-      "session_id": "r8-sep",
-      "number_label": "第85号議案",
-      "kind": "議案",
-      "title": "損害賠償の額を定めることについて（市民病院医療事故）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "gifu-r8-sep-023",
-      "session_id": "r8-sep",
-      "number_label": "第86号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市下水道事業会計補正予算（第2号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "gifu-r8-sep-024",
-      "session_id": "r8-sep",
-      "number_label": "第87号議案",
-      "kind": "議案",
-      "title": "令和7年度岐阜市病院事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "gifu-r8-sep-025",
-      "session_id": "r8-sep",
-      "number_label": "第88号議案",
-      "kind": "議案",
-      "title": "令和7年度岐阜市中央卸売市場事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "gifu-r8-sep-026",
-      "session_id": "r8-sep",
-      "number_label": "第89号議案",
-      "kind": "議案",
-      "title": "令和7年度岐阜市水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "gifu-r8-sep-027",
-      "session_id": "r8-sep",
-      "number_label": "第90号議案",
-      "kind": "議案",
-      "title": "令和7年度岐阜市下水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "gifu-r8-sep-028",
-      "session_id": "r8-sep",
-      "number_label": "第91号議案",
-      "kind": "議案",
-      "title": "人権擁護委員候補者推薦の同意方について",
-      "result": "同意",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "gifu-r8-nov-001",
-      "session_id": "r8-nov",
-      "number_label": "第92号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市一般会計補正予算（第4号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "gifu-r8-nov-002",
-      "session_id": "r8-nov",
-      "number_label": "第93号議案",
-      "kind": "議案",
-      "title": "岐阜市手数料徴収条例の一部を改正する条例の一部を改正する条例制定について（総務）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "gifu-r8-nov-003",
-      "session_id": "r8-nov",
-      "number_label": "第94号議案",
-      "kind": "議案",
-      "title": "岐阜市手数料徴収条例の一部を改正する条例制定について（厚生）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "gifu-r8-nov-004",
-      "session_id": "r8-nov",
-      "number_label": "第95号議案",
-      "kind": "議案",
-      "title": "岐阜市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "gifu-r8-nov-005",
-      "session_id": "r8-nov",
-      "number_label": "第96号議案",
-      "kind": "議案",
-      "title": "岐阜市墓地条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "gifu-r8-nov-006",
-      "session_id": "r8-nov",
-      "number_label": "第97号議案",
-      "kind": "議案",
-      "title": "岐阜市火災予防条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "gifu-r8-nov-007",
-      "session_id": "r8-nov",
-      "number_label": "第98号議案",
-      "kind": "議案",
-      "title": "岐阜市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "gifu-r8-nov-008",
-      "session_id": "r8-nov",
-      "number_label": "第99号議案",
-      "kind": "議案",
-      "title": "工事請負契約の変更について（岐阜薬科大学学舎建設工事）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "gifu-r8-nov-009",
-      "session_id": "r8-nov",
-      "number_label": "第100号議案",
-      "kind": "議案",
-      "title": "財産の取得について（自動運転バス）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "gifu-r8-nov-010",
-      "session_id": "r8-nov",
-      "number_label": "第101号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市文化センター及び岐阜市民会館）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "gifu-r8-nov-011",
-      "session_id": "r8-nov",
-      "number_label": "第102号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市生涯学習／女性センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "gifu-r8-nov-012",
-      "session_id": "r8-nov",
-      "number_label": "第103号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市道の駅柳津交流センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "gifu-r8-nov-013",
-      "session_id": "r8-nov",
-      "number_label": "第104号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（障害者生活支援センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "gifu-r8-nov-014",
-      "session_id": "r8-nov",
-      "number_label": "第105号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市民福祉活動センター会議室）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "gifu-r8-nov-015",
-      "session_id": "r8-nov",
-      "number_label": "第106号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（和楽園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "gifu-r8-nov-016",
-      "session_id": "r8-nov",
-      "number_label": "第107号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（友楽園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "gifu-r8-nov-017",
-      "session_id": "r8-nov",
-      "number_label": "第108号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（西部福祉会館）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "gifu-r8-nov-018",
-      "session_id": "r8-nov",
-      "number_label": "第109号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（三楽園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "gifu-r8-nov-019",
-      "session_id": "r8-nov",
-      "number_label": "第110号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（柳津高齢者福祉センター及び柳津児童館）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "gifu-r8-nov-020",
-      "session_id": "r8-nov",
-      "number_label": "第111号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（みやこ老人センター及び岐阜市福祉健康センター会議室）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "gifu-r8-nov-021",
-      "session_id": "r8-nov",
-      "number_label": "第112号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（高齢者交流センター及び岐阜市高齢者福祉会館会議室）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "gifu-r8-nov-022",
-      "session_id": "r8-nov",
-      "number_label": "第113号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市三田洞神仏温泉）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "gifu-r8-nov-023",
-      "session_id": "r8-nov",
-      "number_label": "第114号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（梅林児童館）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "gifu-r8-nov-024",
-      "session_id": "r8-nov",
-      "number_label": "第115号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（黒野児童館）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "gifu-r8-nov-025",
-      "session_id": "r8-nov",
-      "number_label": "第116号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（東児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "gifu-r8-nov-026",
-      "session_id": "r8-nov",
-      "number_label": "第117号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（加納児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "gifu-r8-nov-027",
-      "session_id": "r8-nov",
-      "number_label": "第118号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（西児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "gifu-r8-nov-028",
-      "session_id": "r8-nov",
-      "number_label": "第119号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（日光児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "gifu-r8-nov-029",
-      "session_id": "r8-nov",
-      "number_label": "第120号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（本郷児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "gifu-r8-nov-030",
-      "session_id": "r8-nov",
-      "number_label": "第121号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（長良児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "gifu-r8-nov-031",
-      "session_id": "r8-nov",
-      "number_label": "第122号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（長森児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "gifu-r8-nov-032",
-      "session_id": "r8-nov",
-      "number_label": "第123号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岩野田児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "gifu-r8-nov-033",
-      "session_id": "r8-nov",
-      "number_label": "第124号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（サンフレンドみわ・児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "gifu-r8-nov-034",
-      "session_id": "r8-nov",
-      "number_label": "第125号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（サンフレンドうずら・児童センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "gifu-r8-nov-035",
-      "session_id": "r8-nov",
-      "number_label": "第126号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（みやこ園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "gifu-r8-nov-036",
-      "session_id": "r8-nov",
-      "number_label": "第127号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市立第二恵光ほか3施設）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "gifu-r8-nov-037",
-      "session_id": "r8-nov",
-      "number_label": "第128号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（白杖園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 37
-    },
-    {
-      "id": "gifu-r8-nov-038",
-      "session_id": "r8-nov",
-      "number_label": "第129号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市東部コミュニティセンター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 38
-    },
-    {
-      "id": "gifu-r8-nov-039",
-      "session_id": "r8-nov",
-      "number_label": "第130号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市西部コミュニティセンター及び交楽園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 39
-    },
-    {
-      "id": "gifu-r8-nov-040",
-      "session_id": "r8-nov",
-      "number_label": "第131号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市北部コミュニティセンター及び長寿園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 40
-    },
-    {
-      "id": "gifu-r8-nov-041",
-      "session_id": "r8-nov",
-      "number_label": "第132号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市南部コミュニティセンター及び陽楽園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 41
-    },
-    {
-      "id": "gifu-r8-nov-042",
-      "session_id": "r8-nov",
-      "number_label": "第133号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市日光コミュニティセンター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 42
-    },
-    {
-      "id": "gifu-r8-nov-043",
-      "session_id": "r8-nov",
-      "number_label": "第134号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市長森コミュニティセンター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 43
-    },
-    {
-      "id": "gifu-r8-nov-044",
-      "session_id": "r8-nov",
-      "number_label": "第135号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市市橋コミュニティセンター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 44
-    },
-    {
-      "id": "gifu-r8-nov-045",
-      "session_id": "r8-nov",
-      "number_label": "第136号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市北東部コミュニティセンター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 45
-    },
-    {
-      "id": "gifu-r8-nov-046",
-      "session_id": "r8-nov",
-      "number_label": "第137号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（リフレ芥見）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 46
-    },
-    {
-      "id": "gifu-r8-nov-047",
-      "session_id": "r8-nov",
-      "number_label": "第138号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（ながら川ふれあいの森）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 47
-    },
-    {
-      "id": "gifu-r8-nov-048",
-      "session_id": "r8-nov",
-      "number_label": "第139号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（長良川国際会議場）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 48
-    },
-    {
-      "id": "gifu-r8-nov-049",
-      "session_id": "r8-nov",
-      "number_label": "第140号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市文化産業交流センター）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 49
-    },
-    {
-      "id": "gifu-r8-nov-050",
-      "session_id": "r8-nov",
-      "number_label": "第141号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市長良川鵜飼伝承館）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 50
-    },
-    {
-      "id": "gifu-r8-nov-051",
-      "session_id": "r8-nov",
-      "number_label": "第142号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（清住町自転車駐車場ほか4施設）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 51
-    },
-    {
-      "id": "gifu-r8-nov-052",
-      "session_id": "r8-nov",
-      "number_label": "第143号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（西岐阜駅北1自転車駐車場ほか3施設）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 52
-    },
-    {
-      "id": "gifu-r8-nov-053",
-      "session_id": "r8-nov",
-      "number_label": "第144号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜ファミリーパーク）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 53
-    },
-    {
-      "id": "gifu-r8-nov-054",
-      "session_id": "r8-nov",
-      "number_label": "第145号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（長良公園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 54
-    },
-    {
-      "id": "gifu-r8-nov-055",
-      "session_id": "r8-nov",
-      "number_label": "第146号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（福光中央公園及び八ツ草公園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 55
-    },
-    {
-      "id": "gifu-r8-nov-056",
-      "session_id": "r8-nov",
-      "number_label": "第147号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（早田西公園ほか3施設）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 56
-    },
-    {
-      "id": "gifu-r8-nov-057",
-      "session_id": "r8-nov",
-      "number_label": "第148号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（境川緑道公園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 57
-    },
-    {
-      "id": "gifu-r8-nov-058",
-      "session_id": "r8-nov",
-      "number_label": "第149号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（北西部運動公園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 58
-    },
-    {
-      "id": "gifu-r8-nov-059",
-      "session_id": "r8-nov",
-      "number_label": "第150号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市畜産センター公園）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 59
-    },
-    {
-      "id": "gifu-r8-nov-060",
-      "session_id": "r8-nov",
-      "number_label": "第151号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市金公園地下駐車場）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 60
-    },
-    {
-      "id": "gifu-r8-nov-061",
-      "session_id": "r8-nov",
-      "number_label": "第152号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市駅西駐車場及び岐阜シティ・タワー43地下駐車場）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 61
-    },
-    {
-      "id": "gifu-r8-nov-062",
-      "session_id": "r8-nov",
-      "number_label": "第153号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市北青少年会館ほか3施設）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 62
-    },
-    {
-      "id": "gifu-r8-nov-063",
-      "session_id": "r8-nov",
-      "number_label": "第154号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市中央青少年会館）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 63
-    },
-    {
-      "id": "gifu-r8-nov-064",
-      "session_id": "r8-nov",
-      "number_label": "第155号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市少年自然の家）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 64
-    },
-    {
-      "id": "gifu-r8-nov-065",
-      "session_id": "r8-nov",
-      "number_label": "第156号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（ドリームシアター岐阜）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 65
-    },
-    {
-      "id": "gifu-r8-nov-066",
-      "session_id": "r8-nov",
-      "number_label": "第157号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市民総合体育館ほか6施設）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 66
-    },
-    {
-      "id": "gifu-r8-nov-067",
-      "session_id": "r8-nov",
-      "number_label": "第158号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市北部体育館ほか4施設）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 67
-    },
-    {
-      "id": "gifu-r8-nov-068",
-      "session_id": "r8-nov",
-      "number_label": "第159号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（岐阜市体育ルーム）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 68
-    },
-    {
-      "id": "gifu-r8-nov-069",
-      "session_id": "r8-nov",
-      "number_label": "第160号議案",
-      "kind": "議案",
-      "title": "指定管理者の指定について（厚八運動場）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 69
-    },
-    {
-      "id": "gifu-r8-nov-070",
-      "session_id": "r8-nov",
-      "number_label": "第161号議案",
-      "kind": "議案",
-      "title": "市道路線の認定及び変更について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 70
-    },
-    {
-      "id": "gifu-r8-nov-071",
-      "session_id": "r8-nov",
-      "number_label": "第162号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市水道事業会計補正予算（第1号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 71
-    },
-    {
-      "id": "gifu-r8-nov-072",
-      "session_id": "r8-nov",
-      "number_label": "第163号議案",
-      "kind": "議案",
-      "title": "令和8年度岐阜市一般会計補正予算（第5号）",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 72
-    },
-    {
-      "id": "gifu-r8-nov-073",
-      "session_id": "r8-nov",
-      "number_label": "第164号議案",
-      "kind": "議案",
-      "title": "岐阜市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 73
-    },
-    {
-      "id": "gifu-r8-nov-074",
-      "session_id": "r8-nov",
-      "number_label": "第165号議案",
-      "kind": "議案",
-      "title": "岐阜市職員の給与に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 74
-    },
-    {
-      "id": "gifu-r8-nov-075",
-      "session_id": "r8-nov",
-      "number_label": "第166号議案",
-      "kind": "議案",
-      "title": "岐阜市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 75
-    },
-    {
-      "id": "gifu-r8-nov-076",
-      "session_id": "r8-nov",
-      "number_label": "第167号議案",
-      "kind": "議案",
-      "title": "特別職の職員の給与に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 76
-    },
-    {
-      "id": "gifu-r8-nov-077",
-      "session_id": "r8-nov",
-      "number_label": "第168号議案",
-      "kind": "議案",
-      "title": "市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 77
-    },
-    {
-      "id": "gifu-r8-nov-078",
-      "session_id": "r8-nov",
-      "number_label": "市議第5号議案",
-      "kind": "議員提出議案",
-      "title": "第92号議案令和8年度岐阜市一般会計補正予算（第4号）に対する附帯決議",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 78
-    },
-    {
-      "id": "gifu-r8-nov-079",
-      "session_id": "r8-nov",
-      "number_label": "市議第6号議案",
-      "kind": "議員提出議案",
-      "title": "新大学設置対策特別委員会の設置について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 79
-    },
-    {
-      "id": "gifu-r8-nov-080",
-      "session_id": "r8-nov",
-      "number_label": "市議第7号議案",
-      "kind": "議員提出議案",
-      "title": "岐阜市議会の個人情報の保護に関する条例の一部を改正する条例制定について",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 80
-    },
-    {
-      "id": "gifu-r8-nov-081",
-      "session_id": "r8-nov",
-      "number_label": "市議第8号議案",
-      "kind": "議員提出議案",
-      "title": "交通事故等による被害を受けた胎児に係る法整備を求める意見書",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 81
-    },
-    {
-      "id": "gifu-r8-nov-082",
-      "session_id": "r8-nov",
-      "number_label": "市議第9号議案",
-      "kind": "議員提出議案",
-      "title": "ひきこもり支援に関する法整備を求める意見書",
-      "result": "可決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 82
-    },
-    {
-      "id": "gifu-r8-nov-083",
-      "session_id": "r8-nov",
-      "number_label": "市議第10号議案",
-      "kind": "議員提出議案",
-      "title": "非核三原則の堅持を求める意見書",
-      "result": "否決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 83
-    },
-    {
-      "id": "gifu-r8-nov-084",
-      "session_id": "r8-nov",
-      "number_label": "市議第11号議案",
-      "kind": "議員提出議案",
-      "title": "中学校における免許外教科担任を解消するために非常勤講師に係る予算の拡充を求める意見書",
-      "result": "否決",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 84
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "gifu-r8-may-extra-001",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について（岐阜市税条例等の一部を改正する条例制定について）」は、令和8年第2回臨時会の公式資料に報第6号として掲載されています。結果は「承認」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事項の報告について（岐阜市税条例等の一部を改正する条例制定について）」は、令和8年第2回臨時会の公式資料に報第6号として掲載されています。結果は「承認」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r805sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-002",
-      "level": "normal",
-      "summary": "「監査委員選任の同意方について」は、令和8年第2回臨時会の公式資料に第49号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査委員選任の同意方について」は、令和8年第2回臨時会の公式資料に第49号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r805sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-003",
-      "level": "normal",
-      "summary": "「常任委員会委員及び議会運営委員会委員の選任」は、令和8年第2回臨時会の公式資料に選挙等として掲載されています。結果は「選任」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「常任委員会委員及び議会運営委員会委員の選任」は、令和8年第2回臨時会の公式資料に選挙等として掲載されています。結果は「選任」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-004",
-      "level": "normal",
-      "summary": "「岐阜県後期高齢者医療広域連合議会議員の選挙」は、令和8年第2回臨時会の公式資料に選挙等として掲載されています。結果は「当選」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜県後期高齢者医療広域連合議会議員の選挙」は、令和8年第2回臨時会の公式資料に選挙等として掲載されています。結果は「当選」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-005",
-      "level": "normal",
-      "summary": "「各常任委員会、議会運営委員会の委員長及び副委員長の互選結果」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「各常任委員会、議会運営委員会の委員長及び副委員長の互選結果」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-006",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について」は、令和8年第2回臨時会の公式資料に報第7号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事項の報告について」は、令和8年第2回臨時会の公式資料に報第7号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-007",
-      "level": "normal",
-      "summary": "「例月現金出納検査結果報告書（令和8年1月分～令和8年2月分）」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「例月現金出納検査結果報告書（令和8年1月分～令和8年2月分）」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-008",
-      "level": "normal",
-      "summary": "「監査結果報告書（定期監査及び行政監査・子ども未来部・教育委員会）」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「監査結果報告書（定期監査及び行政監査・子ども未来部・教育委員会）」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-may-extra-009",
-      "level": "normal",
-      "summary": "「工事監査結果報告書（令和7年度分・急傾斜地崩壊対策工事）」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事監査結果報告書（令和7年度分・急傾斜地崩壊対策工事）」は、令和8年第2回臨時会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r805giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-001",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市一般会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に第50号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市一般会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に第50号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-002",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市土地区画整理事業特別会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に第51号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市土地区画整理事業特別会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に第51号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-003",
-      "level": "normal",
-      "summary": "「岐阜市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について（厚生）」は、令和8年第3回（6月）定例会の公式資料に第52号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について（厚生）」は、令和8年第3回（6月）定例会の公式資料に第52号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-004",
-      "level": "normal",
-      "summary": "「岐阜市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について（文教）」は、令和8年第3回（6月）定例会の公式資料に第53号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について（文教）」は、令和8年第3回（6月）定例会の公式資料に第53号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-005",
-      "level": "normal",
-      "summary": "「岐阜市税条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第54号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市税条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第54号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-006",
-      "level": "normal",
-      "summary": "「岐阜市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第55号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第55号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-007",
-      "level": "normal",
-      "summary": "「岐阜市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第56号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第56号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-008",
-      "level": "normal",
-      "summary": "「岐阜市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第57号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第57号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-009",
-      "level": "normal",
-      "summary": "「財産の取得について（水槽付消防ポンプ自動車）」は、令和8年第3回（6月）定例会の公式資料に第58号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について（水槽付消防ポンプ自動車）」は、令和8年第3回（6月）定例会の公式資料に第58号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-010",
-      "level": "normal",
-      "summary": "「財産の取得について（高規格救急車）」は、令和8年第3回（6月）定例会の公式資料に第59号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について（高規格救急車）」は、令和8年第3回（6月）定例会の公式資料に第59号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-011",
-      "level": "normal",
-      "summary": "「町の区域の変更について」は、令和8年第3回（6月）定例会の公式資料に第60号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「町の区域の変更について」は、令和8年第3回（6月）定例会の公式資料に第60号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-012",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市下水道事業会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に第61号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市下水道事業会計補正予算（第1号）」は、令和8年第3回（6月）定例会の公式資料に第61号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-013",
-      "level": "normal",
-      "summary": "「岐阜市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第62号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例制定について」は、令和8年第3回（6月）定例会の公式資料に第62号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-014",
-      "level": "normal",
-      "summary": "「農業委員会委員任命の同意方について」は、令和8年第3回（6月）定例会の公式資料に第63号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「農業委員会委員任命の同意方について」は、令和8年第3回（6月）定例会の公式資料に第63号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-015",
-      "level": "normal",
-      "summary": "「岐阜市名誉市民の推挙について」は、令和8年第3回（6月）定例会の公式資料に第64号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市名誉市民の推挙について」は、令和8年第3回（6月）定例会の公式資料に第64号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-016",
-      "level": "normal",
-      "summary": "「「マイナンバーカードの取得いかんにかかわらず、全ての岐阜市民に国からの物価高騰対策費の支給を求める」請願」は、令和8年第3回（6月）定例会の公式資料に請願第2号として掲載されています。結果は「不採択」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「「マイナンバーカードの取得いかんにかかわらず、全ての岐阜市民に国からの物価高騰対策費の支給を求める」請願」は、令和8年第3回（6月）定例会の公式資料に請願第2号として掲載されています。結果は「不採択」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-017",
-      "level": "normal",
-      "summary": "「自衛隊員の処遇改善及び退職自衛官の再就職促進に関する意見書」は、令和8年第3回（6月）定例会の公式資料に市議第4号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「自衛隊員の処遇改善及び退職自衛官の再就職促進に関する意見書」は、令和8年第3回（6月）定例会の公式資料に市議第4号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r806sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-018",
-      "level": "normal",
-      "summary": "「岐阜県後期高齢者医療広域連合議会議員の補欠選挙」は、令和8年第3回（6月）定例会の公式資料に選挙等として掲載されています。結果は「当選」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜県後期高齢者医療広域連合議会議員の補欠選挙」は、令和8年第3回（6月）定例会の公式資料に選挙等として掲載されています。結果は「当選」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-019",
-      "level": "normal",
-      "summary": "「木曽川右岸地帯水防事務組合議会議員の選挙」は、令和8年第3回（6月）定例会の公式資料に選挙等として掲載されています。結果は「当選」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「木曽川右岸地帯水防事務組合議会議員の選挙」は、令和8年第3回（6月）定例会の公式資料に選挙等として掲載されています。結果は「当選」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-020",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について」は、令和8年第3回（6月）定例会の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事項の報告について」は、令和8年第3回（6月）定例会の公式資料に報第8号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-021",
-      "level": "normal",
-      "summary": "「繰越計算書の報告について（令和7年度岐阜市一般会計繰越計算書及び令和7年度岐阜市土地区画整理事業特別会計繰越計算書）」は、令和8年第3回（6月）定例会の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「繰越計算書の報告について（令和7年度岐阜市一般会計繰越計算書及び令和7年度岐阜市土地区画整理事業特別会計繰越計算書）」は、令和8年第3回（6月）定例会の公式資料に報第9号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-022",
-      "level": "normal",
-      "summary": "「繰越計算書の報告について（令和7年度岐阜市水道事業会計繰越計算書及び令和7年度岐阜市下水道事業会計繰越計算書）」は、令和8年第3回（6月）定例会の公式資料に報第10号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「繰越計算書の報告について（令和7年度岐阜市水道事業会計繰越計算書及び令和7年度岐阜市下水道事業会計繰越計算書）」は、令和8年第3回（6月）定例会の公式資料に報第10号として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-june-023",
-      "level": "normal",
-      "summary": "「例月現金出納検査結果報告書（一般会計、特別会計及び基金（令和8年3月分）・公営企業会計（令和8年3月分（1次検査分）））」は、令和8年第3回（6月）定例会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「例月現金出納検査結果報告書（一般会計、特別会計及び基金（令和8年3月分）・公営企業会計（令和8年3月分（1次検査分）））」は、令和8年第3回（6月）定例会の公式資料に報告等として掲載されています。結果は「報告」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r806giketsu.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-001",
-      "level": "normal",
-      "summary": "「専決処分事項の報告について（令和8年度岐阜市一般会計補正予算（第2号））」は、令和8年第4回（9月）定例会の公式資料に報第11号として掲載されています。結果は「承認」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事項の報告について（令和8年度岐阜市一般会計補正予算（第2号））」は、令和8年第4回（9月）定例会の公式資料に報第11号として掲載されています。結果は「承認」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-002",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市一般会計補正予算（第3号）」は、令和8年第4回（9月）定例会の公式資料に第65号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市一般会計補正予算（第3号）」は、令和8年第4回（9月）定例会の公式資料に第65号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-003",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市競輪事業特別会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第66号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市競輪事業特別会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第66号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-004",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市介護保険事業特別会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第67号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市介護保険事業特別会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第67号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-005",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市国民健康保険事業特別会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第68号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市国民健康保険事業特別会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第68号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-006",
-      "level": "normal",
-      "summary": "「岐阜市税条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第69号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市税条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第69号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-007",
-      "level": "normal",
-      "summary": "「岐阜市手数料徴収条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第70号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市手数料徴収条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第70号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-008",
-      "level": "normal",
-      "summary": "「岐阜市印鑑条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第71号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市印鑑条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第71号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-009",
-      "level": "normal",
-      "summary": "「岐阜市指定通所支援の事業等の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第72号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市指定通所支援の事業等の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第72号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-010",
-      "level": "normal",
-      "summary": "「岐阜市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第73号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第73号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-011",
-      "level": "normal",
-      "summary": "「岐阜市斎場条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第74号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市斎場条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第74号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-012",
-      "level": "normal",
-      "summary": "「岐阜市勤労会館条例を廃止する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第75号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市勤労会館条例を廃止する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第75号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-013",
-      "level": "normal",
-      "summary": "「岐阜市勤労者ふれあいセンター条例を廃止する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第76号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市勤労者ふれあいセンター条例を廃止する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第76号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-014",
-      "level": "normal",
-      "summary": "「岐阜市景観条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第77号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市景観条例の一部を改正する条例制定について」は、令和8年第4回（9月）定例会の公式資料に第77号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-015",
-      "level": "normal",
-      "summary": "「工事請負契約の締結について（藍川小学校校舎解体工事）」は、令和8年第4回（9月）定例会の公式資料に第78号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の締結について（藍川小学校校舎解体工事）」は、令和8年第4回（9月）定例会の公式資料に第78号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-016",
-      "level": "normal",
-      "summary": "「工事請負契約の締結について（藍川東中学校校舎解体工事）」は、令和8年第4回（9月）定例会の公式資料に第79号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の締結について（藍川東中学校校舎解体工事）」は、令和8年第4回（9月）定例会の公式資料に第79号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-017",
-      "level": "normal",
-      "summary": "「財産の取得について（梯子車）」は、令和8年第4回（9月）定例会の公式資料に第80号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について（梯子車）」は、令和8年第4回（9月）定例会の公式資料に第80号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-018",
-      "level": "normal",
-      "summary": "「和解及び損害賠償の額を定めることについて（農業用施設管理瑕疵による原動機付自転車転倒事故）」は、令和8年第4回（9月）定例会の公式資料に第81号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「和解及び損害賠償の額を定めることについて（農業用施設管理瑕疵による原動機付自転車転倒事故）」は、令和8年第4回（9月）定例会の公式資料に第81号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-019",
-      "level": "normal",
-      "summary": "「市道路線の認定及び廃止について」は、令和8年第4回（9月）定例会の公式資料に第82号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定及び廃止について」は、令和8年第4回（9月）定例会の公式資料に第82号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-020",
-      "level": "normal",
-      "summary": "「令和7年度岐阜市一般会計、特別会計歳入歳出決算認定について」は、令和8年第4回（9月）定例会の公式資料に第83号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度岐阜市一般会計、特別会計歳入歳出決算認定について」は、令和8年第4回（9月）定例会の公式資料に第83号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-021",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市病院事業会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第84号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市病院事業会計補正予算（第1号）」は、令和8年第4回（9月）定例会の公式資料に第84号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-022",
-      "level": "normal",
-      "summary": "「損害賠償の額を定めることについて（市民病院医療事故）」は、令和8年第4回（9月）定例会の公式資料に第85号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「損害賠償の額を定めることについて（市民病院医療事故）」は、令和8年第4回（9月）定例会の公式資料に第85号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-023",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市下水道事業会計補正予算（第2号）」は、令和8年第4回（9月）定例会の公式資料に第86号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市下水道事業会計補正予算（第2号）」は、令和8年第4回（9月）定例会の公式資料に第86号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-024",
-      "level": "normal",
-      "summary": "「令和7年度岐阜市病院事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第87号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度岐阜市病院事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第87号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-025",
-      "level": "normal",
-      "summary": "「令和7年度岐阜市中央卸売市場事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第88号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度岐阜市中央卸売市場事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第88号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-026",
-      "level": "normal",
-      "summary": "「令和7年度岐阜市水道事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第89号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度岐阜市水道事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第89号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-027",
-      "level": "normal",
-      "summary": "「令和7年度岐阜市下水道事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第90号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度岐阜市下水道事業会計決算認定について」は、令和8年第4回（9月）定例会の公式資料に第90号議案として掲載されています。結果は「認定」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-sep-028",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者推薦の同意方について」は、令和8年第4回（9月）定例会の公式資料に第91号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者推薦の同意方について」は、令和8年第4回（9月）定例会の公式資料に第91号議案として掲載されています。結果は「同意」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-001",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市一般会計補正予算（第4号）」は、令和8年第5回（11月）定例会の公式資料に第92号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市一般会計補正予算（第4号）」は、令和8年第5回（11月）定例会の公式資料に第92号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-002",
-      "level": "normal",
-      "summary": "「岐阜市手数料徴収条例の一部を改正する条例の一部を改正する条例制定について（総務）」は、令和8年第5回（11月）定例会の公式資料に第93号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市手数料徴収条例の一部を改正する条例の一部を改正する条例制定について（総務）」は、令和8年第5回（11月）定例会の公式資料に第93号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-003",
-      "level": "normal",
-      "summary": "「岐阜市手数料徴収条例の一部を改正する条例制定について（厚生）」は、令和8年第5回（11月）定例会の公式資料に第94号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市手数料徴収条例の一部を改正する条例制定について（厚生）」は、令和8年第5回（11月）定例会の公式資料に第94号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-004",
-      "level": "normal",
-      "summary": "「岐阜市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第95号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第95号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-005",
-      "level": "normal",
-      "summary": "「岐阜市墓地条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第96号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市墓地条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第96号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-006",
-      "level": "normal",
-      "summary": "「岐阜市火災予防条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第97号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市火災予防条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第97号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-007",
-      "level": "normal",
-      "summary": "「岐阜市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第98号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第98号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-008",
-      "level": "normal",
-      "summary": "「工事請負契約の変更について（岐阜薬科大学学舎建設工事）」は、令和8年第5回（11月）定例会の公式資料に第99号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「工事請負契約の変更について（岐阜薬科大学学舎建設工事）」は、令和8年第5回（11月）定例会の公式資料に第99号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-009",
-      "level": "normal",
-      "summary": "「財産の取得について（自動運転バス）」は、令和8年第5回（11月）定例会の公式資料に第100号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の取得について（自動運転バス）」は、令和8年第5回（11月）定例会の公式資料に第100号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-010",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市文化センター及び岐阜市民会館）」は、令和8年第5回（11月）定例会の公式資料に第101号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市文化センター及び岐阜市民会館）」は、令和8年第5回（11月）定例会の公式資料に第101号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-011",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市生涯学習／女性センター）」は、令和8年第5回（11月）定例会の公式資料に第102号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市生涯学習／女性センター）」は、令和8年第5回（11月）定例会の公式資料に第102号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-012",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市道の駅柳津交流センター）」は、令和8年第5回（11月）定例会の公式資料に第103号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市道の駅柳津交流センター）」は、令和8年第5回（11月）定例会の公式資料に第103号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-013",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（障害者生活支援センター）」は、令和8年第5回（11月）定例会の公式資料に第104号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（障害者生活支援センター）」は、令和8年第5回（11月）定例会の公式資料に第104号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-014",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市民福祉活動センター会議室）」は、令和8年第5回（11月）定例会の公式資料に第105号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市民福祉活動センター会議室）」は、令和8年第5回（11月）定例会の公式資料に第105号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-015",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（和楽園）」は、令和8年第5回（11月）定例会の公式資料に第106号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（和楽園）」は、令和8年第5回（11月）定例会の公式資料に第106号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-016",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（友楽園）」は、令和8年第5回（11月）定例会の公式資料に第107号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（友楽園）」は、令和8年第5回（11月）定例会の公式資料に第107号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-017",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（西部福祉会館）」は、令和8年第5回（11月）定例会の公式資料に第108号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（西部福祉会館）」は、令和8年第5回（11月）定例会の公式資料に第108号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-018",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（三楽園）」は、令和8年第5回（11月）定例会の公式資料に第109号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（三楽園）」は、令和8年第5回（11月）定例会の公式資料に第109号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-019",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（柳津高齢者福祉センター及び柳津児童館）」は、令和8年第5回（11月）定例会の公式資料に第110号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（柳津高齢者福祉センター及び柳津児童館）」は、令和8年第5回（11月）定例会の公式資料に第110号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-020",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（みやこ老人センター及び岐阜市福祉健康センター会議室）」は、令和8年第5回（11月）定例会の公式資料に第111号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（みやこ老人センター及び岐阜市福祉健康センター会議室）」は、令和8年第5回（11月）定例会の公式資料に第111号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-021",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（高齢者交流センター及び岐阜市高齢者福祉会館会議室）」は、令和8年第5回（11月）定例会の公式資料に第112号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（高齢者交流センター及び岐阜市高齢者福祉会館会議室）」は、令和8年第5回（11月）定例会の公式資料に第112号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-022",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市三田洞神仏温泉）」は、令和8年第5回（11月）定例会の公式資料に第113号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市三田洞神仏温泉）」は、令和8年第5回（11月）定例会の公式資料に第113号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-023",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（梅林児童館）」は、令和8年第5回（11月）定例会の公式資料に第114号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（梅林児童館）」は、令和8年第5回（11月）定例会の公式資料に第114号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-024",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（黒野児童館）」は、令和8年第5回（11月）定例会の公式資料に第115号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（黒野児童館）」は、令和8年第5回（11月）定例会の公式資料に第115号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-025",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（東児童センター）」は、令和8年第5回（11月）定例会の公式資料に第116号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（東児童センター）」は、令和8年第5回（11月）定例会の公式資料に第116号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-026",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（加納児童センター）」は、令和8年第5回（11月）定例会の公式資料に第117号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（加納児童センター）」は、令和8年第5回（11月）定例会の公式資料に第117号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-027",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（西児童センター）」は、令和8年第5回（11月）定例会の公式資料に第118号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（西児童センター）」は、令和8年第5回（11月）定例会の公式資料に第118号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-028",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（日光児童センター）」は、令和8年第5回（11月）定例会の公式資料に第119号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（日光児童センター）」は、令和8年第5回（11月）定例会の公式資料に第119号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-029",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（本郷児童センター）」は、令和8年第5回（11月）定例会の公式資料に第120号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（本郷児童センター）」は、令和8年第5回（11月）定例会の公式資料に第120号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-030",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（長良児童センター）」は、令和8年第5回（11月）定例会の公式資料に第121号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（長良児童センター）」は、令和8年第5回（11月）定例会の公式資料に第121号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-031",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（長森児童センター）」は、令和8年第5回（11月）定例会の公式資料に第122号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（長森児童センター）」は、令和8年第5回（11月）定例会の公式資料に第122号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-032",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岩野田児童センター）」は、令和8年第5回（11月）定例会の公式資料に第123号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岩野田児童センター）」は、令和8年第5回（11月）定例会の公式資料に第123号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-033",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（サンフレンドみわ・児童センター）」は、令和8年第5回（11月）定例会の公式資料に第124号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（サンフレンドみわ・児童センター）」は、令和8年第5回（11月）定例会の公式資料に第124号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-034",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（サンフレンドうずら・児童センター）」は、令和8年第5回（11月）定例会の公式資料に第125号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（サンフレンドうずら・児童センター）」は、令和8年第5回（11月）定例会の公式資料に第125号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-035",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（みやこ園）」は、令和8年第5回（11月）定例会の公式資料に第126号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（みやこ園）」は、令和8年第5回（11月）定例会の公式資料に第126号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-036",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市立第二恵光ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第127号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市立第二恵光ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第127号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-037",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（白杖園）」は、令和8年第5回（11月）定例会の公式資料に第128号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（白杖園）」は、令和8年第5回（11月）定例会の公式資料に第128号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-038",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市東部コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第129号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市東部コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第129号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-039",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市西部コミュニティセンター及び交楽園）」は、令和8年第5回（11月）定例会の公式資料に第130号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市西部コミュニティセンター及び交楽園）」は、令和8年第5回（11月）定例会の公式資料に第130号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-040",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市北部コミュニティセンター及び長寿園）」は、令和8年第5回（11月）定例会の公式資料に第131号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市北部コミュニティセンター及び長寿園）」は、令和8年第5回（11月）定例会の公式資料に第131号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-041",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市南部コミュニティセンター及び陽楽園）」は、令和8年第5回（11月）定例会の公式資料に第132号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市南部コミュニティセンター及び陽楽園）」は、令和8年第5回（11月）定例会の公式資料に第132号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-042",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市日光コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第133号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市日光コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第133号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-043",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市長森コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第134号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市長森コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第134号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-044",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市市橋コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第135号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市市橋コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第135号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-045",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市北東部コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第136号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市北東部コミュニティセンター）」は、令和8年第5回（11月）定例会の公式資料に第136号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-046",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（リフレ芥見）」は、令和8年第5回（11月）定例会の公式資料に第137号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（リフレ芥見）」は、令和8年第5回（11月）定例会の公式資料に第137号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-047",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（ながら川ふれあいの森）」は、令和8年第5回（11月）定例会の公式資料に第138号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（ながら川ふれあいの森）」は、令和8年第5回（11月）定例会の公式資料に第138号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-048",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（長良川国際会議場）」は、令和8年第5回（11月）定例会の公式資料に第139号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（長良川国際会議場）」は、令和8年第5回（11月）定例会の公式資料に第139号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-049",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市文化産業交流センター）」は、令和8年第5回（11月）定例会の公式資料に第140号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市文化産業交流センター）」は、令和8年第5回（11月）定例会の公式資料に第140号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-050",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市長良川鵜飼伝承館）」は、令和8年第5回（11月）定例会の公式資料に第141号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市長良川鵜飼伝承館）」は、令和8年第5回（11月）定例会の公式資料に第141号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-051",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（清住町自転車駐車場ほか4施設）」は、令和8年第5回（11月）定例会の公式資料に第142号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（清住町自転車駐車場ほか4施設）」は、令和8年第5回（11月）定例会の公式資料に第142号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-052",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（西岐阜駅北1自転車駐車場ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第143号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（西岐阜駅北1自転車駐車場ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第143号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-053",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜ファミリーパーク）」は、令和8年第5回（11月）定例会の公式資料に第144号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜ファミリーパーク）」は、令和8年第5回（11月）定例会の公式資料に第144号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-054",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（長良公園）」は、令和8年第5回（11月）定例会の公式資料に第145号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（長良公園）」は、令和8年第5回（11月）定例会の公式資料に第145号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-055",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（福光中央公園及び八ツ草公園）」は、令和8年第5回（11月）定例会の公式資料に第146号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（福光中央公園及び八ツ草公園）」は、令和8年第5回（11月）定例会の公式資料に第146号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-056",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（早田西公園ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第147号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（早田西公園ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第147号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-057",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（境川緑道公園）」は、令和8年第5回（11月）定例会の公式資料に第148号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（境川緑道公園）」は、令和8年第5回（11月）定例会の公式資料に第148号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-058",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（北西部運動公園）」は、令和8年第5回（11月）定例会の公式資料に第149号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（北西部運動公園）」は、令和8年第5回（11月）定例会の公式資料に第149号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-059",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市畜産センター公園）」は、令和8年第5回（11月）定例会の公式資料に第150号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市畜産センター公園）」は、令和8年第5回（11月）定例会の公式資料に第150号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-060",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市金公園地下駐車場）」は、令和8年第5回（11月）定例会の公式資料に第151号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市金公園地下駐車場）」は、令和8年第5回（11月）定例会の公式資料に第151号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-061",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市駅西駐車場及び岐阜シティ・タワー43地下駐車場）」は、令和8年第5回（11月）定例会の公式資料に第152号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市駅西駐車場及び岐阜シティ・タワー43地下駐車場）」は、令和8年第5回（11月）定例会の公式資料に第152号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-062",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市北青少年会館ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第153号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市北青少年会館ほか3施設）」は、令和8年第5回（11月）定例会の公式資料に第153号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-063",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市中央青少年会館）」は、令和8年第5回（11月）定例会の公式資料に第154号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市中央青少年会館）」は、令和8年第5回（11月）定例会の公式資料に第154号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-064",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市少年自然の家）」は、令和8年第5回（11月）定例会の公式資料に第155号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市少年自然の家）」は、令和8年第5回（11月）定例会の公式資料に第155号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-065",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（ドリームシアター岐阜）」は、令和8年第5回（11月）定例会の公式資料に第156号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（ドリームシアター岐阜）」は、令和8年第5回（11月）定例会の公式資料に第156号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-066",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市民総合体育館ほか6施設）」は、令和8年第5回（11月）定例会の公式資料に第157号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市民総合体育館ほか6施設）」は、令和8年第5回（11月）定例会の公式資料に第157号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-067",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市北部体育館ほか4施設）」は、令和8年第5回（11月）定例会の公式資料に第158号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市北部体育館ほか4施設）」は、令和8年第5回（11月）定例会の公式資料に第158号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-068",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（岐阜市体育ルーム）」は、令和8年第5回（11月）定例会の公式資料に第159号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（岐阜市体育ルーム）」は、令和8年第5回（11月）定例会の公式資料に第159号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-069",
-      "level": "normal",
-      "summary": "「指定管理者の指定について（厚八運動場）」は、令和8年第5回（11月）定例会の公式資料に第160号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「指定管理者の指定について（厚八運動場）」は、令和8年第5回（11月）定例会の公式資料に第160号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-070",
-      "level": "normal",
-      "summary": "「市道路線の認定及び変更について」は、令和8年第5回（11月）定例会の公式資料に第161号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定及び変更について」は、令和8年第5回（11月）定例会の公式資料に第161号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-071",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市水道事業会計補正予算（第1号）」は、令和8年第5回（11月）定例会の公式資料に第162号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市水道事業会計補正予算（第1号）」は、令和8年第5回（11月）定例会の公式資料に第162号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-072",
-      "level": "normal",
-      "summary": "「令和8年度岐阜市一般会計補正予算（第5号）」は、令和8年第5回（11月）定例会の公式資料に第163号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度岐阜市一般会計補正予算（第5号）」は、令和8年第5回（11月）定例会の公式資料に第163号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-073",
-      "level": "normal",
-      "summary": "「岐阜市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第164号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第164号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-074",
-      "level": "normal",
-      "summary": "「岐阜市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第165号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第165号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-075",
-      "level": "normal",
-      "summary": "「岐阜市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第166号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第166号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-076",
-      "level": "normal",
-      "summary": "「特別職の職員の給与に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第167号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「特別職の職員の給与に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第167号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-077",
-      "level": "normal",
-      "summary": "「市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第168号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に第168号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-078",
-      "level": "normal",
-      "summary": "「第92号議案令和8年度岐阜市一般会計補正予算（第4号）に対する附帯決議」は、令和8年第5回（11月）定例会の公式資料に市議第5号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「第92号議案令和8年度岐阜市一般会計補正予算（第4号）に対する附帯決議」は、令和8年第5回（11月）定例会の公式資料に市議第5号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-079",
-      "level": "normal",
-      "summary": "「新大学設置対策特別委員会の設置について」は、令和8年第5回（11月）定例会の公式資料に市議第6号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「新大学設置対策特別委員会の設置について」は、令和8年第5回（11月）定例会の公式資料に市議第6号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-080",
-      "level": "normal",
-      "summary": "「岐阜市議会の個人情報の保護に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に市議第7号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「岐阜市議会の個人情報の保護に関する条例の一部を改正する条例制定について」は、令和8年第5回（11月）定例会の公式資料に市議第7号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-081",
-      "level": "normal",
-      "summary": "「交通事故等による被害を受けた胎児に係る法整備を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第8号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「交通事故等による被害を受けた胎児に係る法整備を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第8号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-082",
-      "level": "normal",
-      "summary": "「ひきこもり支援に関する法整備を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第9号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「ひきこもり支援に関する法整備を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第9号議案として掲載されています。結果は「可決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-083",
-      "level": "normal",
-      "summary": "「非核三原則の堅持を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第10号議案として掲載されています。結果は「否決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「非核三原則の堅持を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第10号議案として掲載されています。結果は「否決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    },
-    {
-      "bill_id": "gifu-r8-nov-084",
-      "level": "normal",
-      "summary": "「中学校における免許外教科担任を解消するために非常勤講師に係る予算の拡充を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第11号議案として掲載されています。結果は「否決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「中学校における免許外教科担任を解消するために非常勤講師に係る予算の拡充を求める意見書」は、令和8年第5回（11月）定例会の公式資料に市議第11号議案として掲載されています。結果は「否決」です。公式資料（岐阜市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r811sanpi2.pdf"
-    }
-  ],
-  "general_questions": [],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "浅野雅樹",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "浅野裕司",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "石井浩二",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "石川宗一郎",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "石原宏基",
-      "role": null,
-      "faction": "岐阜市民クラブ",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "江崎洋子",
-      "role": null,
-      "faction": "岐阜市議会公明党",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "大塚翔太",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "大野一生",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "可児隆",
-      "role": null,
-      "faction": "健やか緑政",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "河合智美",
-      "role": null,
-      "faction": "岐阜市議会公明党",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 11,
-      "name": "熊田由弘",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "黒田育宏",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "小堀将大",
-      "role": null,
-      "faction": "岐阜市議会公明党",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "小森忠良",
-      "role": null,
-      "faction": "岐阜市民クラブ",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "佐藤幸太",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "杉山利夫",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 17,
-      "name": "須田眞",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 18,
-      "name": "高橋正",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 19,
-      "name": "竹市勲",
-      "role": "議長",
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 20,
-      "name": "田中成佳",
-      "role": null,
-      "faction": "健やか緑政",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 21,
-      "name": "辻孝子",
-      "role": null,
-      "faction": "岐阜市議会公明党",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 22,
-      "name": "道家康生",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 23,
-      "name": "富田耕二",
-      "role": null,
-      "faction": "岐阜市民クラブ",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 24,
-      "name": "西垣信康",
-      "role": "副議長",
-      "faction": "岐阜市議会公明党",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 25,
-      "name": "野本琢磨",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 26,
-      "name": "橋爪大",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 27,
-      "name": "服部勝弘",
-      "role": null,
-      "faction": "健やか緑政",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 28,
-      "name": "林大貴",
-      "role": null,
-      "faction": "日本維新の会岐阜市議会",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 29,
-      "name": "原菜穂子",
-      "role": null,
-      "faction": "にじいろ",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 30,
-      "name": "披田麻衣",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 31,
-      "name": "日比野浩之",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 32,
-      "name": "堀田信夫",
-      "role": null,
-      "faction": "日本共産党岐阜市議会議員団",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 33,
-      "name": "松原和生",
-      "role": null,
-      "faction": "岐阜市民クラブ",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 34,
-      "name": "森下満寿美",
-      "role": null,
-      "faction": "日本共産党岐阜市議会議員団",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 35,
-      "name": "谷藤錦司",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    },
-    {
-      "seat_number": 36,
-      "name": "若山貴嗣",
-      "role": null,
-      "faction": "自民岐阜",
-      "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-may-extra",
+   "name": "令和8年第2回臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-05-07",
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
+   "sort_order": 1,
+   "summary": "2026年5月7日に開会。議案2件・報告4件の計6件を収録。審議結果は公式サイトの会議結果（画像）で公表されていますが、未転記です。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年第2回定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "sort_order": 2,
+   "summary": "議案12件・報告2件・意見書1件の計15件を収録（議第60号は公式資料で未確認のため未収録）。一般質問は12人が通告しています。審議結果と答弁要旨は未転記です。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年第3回定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "sort_order": 3,
+   "summary": "議案8件・認定2件・意見書1件・請願2件の計13件を収録。請願2件はいずれも2026年9月28日に不採択。一般質問は12人が通告しています。その他の審議結果と答弁要旨は未転記です。"
+  },
+  {
+   "id": "r8-december",
+   "name": "令和8年第4回定例会",
+   "kind": "定例会",
+   "starts_on": "2026-12-07",
+   "ends_on": null,
+   "status": "held",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "sort_order": 4,
+   "summary": "2026年12月7日に開会。議案14件・報告3件・意見書1件の計18件を収録。一般質問は11人が通告しています。審議結果は公式サイトの会議結果（画像）で公表されていますが、未転記です。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年3月定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/",
+   "sort_order": 5,
+   "summary": "開催予定です。日程・議案・質問者は公式サイトで未公表です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "ogaki-r8-may-extra-01",
+   "session_id": "r8-may-extra",
+   "number_label": "議第46号",
+   "kind": "議案",
+   "title": "大垣市行政財産の目的外使用に係る使用料徴収条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "ogaki-r8-may-extra-02",
+   "session_id": "r8-may-extra",
+   "number_label": "議第47号",
+   "kind": "議案",
+   "title": "大垣市監査委員の選任について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "ogaki-r8-may-extra-03",
+   "session_id": "r8-may-extra",
+   "number_label": "報第5号",
+   "kind": "報告",
+   "title": "専決処分の報告並びにその承認について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "ogaki-r8-may-extra-04",
+   "session_id": "r8-may-extra",
+   "number_label": "報第6号",
+   "kind": "報告",
+   "title": "専決処分の報告並びにその承認について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "ogaki-r8-may-extra-05",
+   "session_id": "r8-may-extra",
+   "number_label": "報第7号",
+   "kind": "報告",
+   "title": "専決処分の報告並びにその承認について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "ogaki-r8-may-extra-06",
+   "session_id": "r8-may-extra",
+   "number_label": "報第8号",
+   "kind": "報告",
+   "title": "弾力条項適用の報告について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "ogaki-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "議第48号",
+   "kind": "議案",
+   "title": "令和8年度大垣市一般会計補正予算（第2号）",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "ogaki-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議第49号",
+   "kind": "議案",
+   "title": "大垣市職員の分限に関する条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "ogaki-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議第50号",
+   "kind": "議案",
+   "title": "大垣市税条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "ogaki-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議第51号",
+   "kind": "議案",
+   "title": "大垣市国民健康保険条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "ogaki-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議第52号",
+   "kind": "議案",
+   "title": "大垣市介護保険条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "ogaki-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議第53号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "ogaki-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議第54号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "ogaki-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議第55号",
+   "kind": "議案",
+   "title": "損害賠償の額の決定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "ogaki-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "議第56号",
+   "kind": "議案",
+   "title": "市道路線の認定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "ogaki-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "議第57号",
+   "kind": "議案",
+   "title": "市道路線の廃止について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "ogaki-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "議第58号",
+   "kind": "議案",
+   "title": "大垣市副市長の選任について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "ogaki-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "議第59号",
+   "kind": "議案",
+   "title": "大垣市農業委員会委員の任命について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "ogaki-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "報第9号",
+   "kind": "報告",
+   "title": "繰越計算書の報告について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "ogaki-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "報第10号",
+   "kind": "報告",
+   "title": "繰越計算書の報告について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "ogaki-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "意見書",
+   "kind": "意見書",
+   "title": "安定的な皇位継承に係る国会議論促進を求める意見書",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "ogaki-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "議第61号",
+   "kind": "議案",
+   "title": "令和8年度大垣市一般会計補正予算（第3号）",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "ogaki-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "議第62号",
+   "kind": "議案",
+   "title": "令和8年度大垣市国民健康保険事業会計補正予算（第1号）",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "ogaki-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議第63号",
+   "kind": "議案",
+   "title": "令和8年度大垣市介護保険事業会計補正予算（第1号）",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "ogaki-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議第64号",
+   "kind": "議案",
+   "title": "大垣市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "ogaki-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議第65号",
+   "kind": "議案",
+   "title": "大垣市景観条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "ogaki-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議第66号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "ogaki-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議第67号",
+   "kind": "議案",
+   "title": "令和7年度大垣市公営企業会計未処分利益剰余金の処分について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "ogaki-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議第68号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "ogaki-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "認第1号",
+   "kind": "認定",
+   "title": "令和7年度大垣市一般会計及び特別会計決算の認定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "ogaki-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "認第2号",
+   "kind": "認定",
+   "title": "令和7年度大垣市公営企業会計決算の認定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "ogaki-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "意見書",
+   "kind": "意見書",
+   "title": "ドナーミルクの利用拡大を求める意見書",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "ogaki-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "「核兵器禁止条約」に署名・批准を求める意見書採択についての請願書",
+   "result": "不採択",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "ogaki-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "要配慮個人情報の本人同意なき第三者提供の見直しを求める意見書提出についての請願",
+   "result": "不採択",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "ogaki-r8-december-01",
+   "session_id": "r8-december",
+   "number_label": "議第69号",
+   "kind": "議案",
+   "title": "令和8年度大垣市一般会計補正予算（第4号）",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "ogaki-r8-december-02",
+   "session_id": "r8-december",
+   "number_label": "議第70号",
+   "kind": "議案",
+   "title": "令和8年度大垣市病院事業会計補正予算（第1号）",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "ogaki-r8-december-03",
+   "session_id": "r8-december",
+   "number_label": "議第71号",
+   "kind": "議案",
+   "title": "大垣市職員の給与に関する条例等の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "ogaki-r8-december-04",
+   "session_id": "r8-december",
+   "number_label": "議第72号",
+   "kind": "議案",
+   "title": "大垣市心身障害者医療費助成金条例等の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "ogaki-r8-december-05",
+   "session_id": "r8-december",
+   "number_label": "議第73号",
+   "kind": "議案",
+   "title": "大垣市下水道条例の一部改正について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "ogaki-r8-december-06",
+   "session_id": "r8-december",
+   "number_label": "議第74号",
+   "kind": "議案",
+   "title": "請負契約の締結について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "ogaki-r8-december-07",
+   "session_id": "r8-december",
+   "number_label": "議第75号",
+   "kind": "議案",
+   "title": "請負契約の締結について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "ogaki-r8-december-08",
+   "session_id": "r8-december",
+   "number_label": "議第76号",
+   "kind": "議案",
+   "title": "財産の無償譲渡について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "ogaki-r8-december-09",
+   "session_id": "r8-december",
+   "number_label": "議第77号",
+   "kind": "議案",
+   "title": "財産の無償譲渡について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "ogaki-r8-december-10",
+   "session_id": "r8-december",
+   "number_label": "議第78号",
+   "kind": "議案",
+   "title": "損害賠償の額の決定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "ogaki-r8-december-11",
+   "session_id": "r8-december",
+   "number_label": "議第79号",
+   "kind": "議案",
+   "title": "損害賠償の額の決定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "ogaki-r8-december-12",
+   "session_id": "r8-december",
+   "number_label": "議第80号",
+   "kind": "議案",
+   "title": "指定管理者の指定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "ogaki-r8-december-13",
+   "session_id": "r8-december",
+   "number_label": "議第81号",
+   "kind": "議案",
+   "title": "市道路線の認定について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "ogaki-r8-december-14",
+   "session_id": "r8-december",
+   "number_label": "議第82号",
+   "kind": "議案",
+   "title": "大垣市教育委員会委員の任命について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "ogaki-r8-december-15",
+   "session_id": "r8-december",
+   "number_label": "報第11号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "ogaki-r8-december-16",
+   "session_id": "r8-december",
+   "number_label": "報第12号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "ogaki-r8-december-17",
+   "session_id": "r8-december",
+   "number_label": "報第13号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "ogaki-r8-december-18",
+   "session_id": "r8-december",
+   "number_label": "意見書",
+   "kind": "意見書",
+   "title": "医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書",
+   "result": "結果は未転記（公式サイトの会議結果画像で確認待ち）",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "ogaki-r8-may-extra-01",
+   "level": "normal",
+   "summary": "議第46号 大垣市行政財産の目的外使用に係る使用料徴収条例の一部改正について",
+   "body": "令和8年第2回臨時会の議第46号「大垣市行政財産の目的外使用に係る使用料徴収条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-may-extra-02",
+   "level": "normal",
+   "summary": "議第47号 大垣市監査委員の選任について",
+   "body": "令和8年第2回臨時会の議第47号「大垣市監査委員の選任について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-may-extra-03",
+   "level": "normal",
+   "summary": "報第5号 専決処分の報告並びにその承認について",
+   "body": "令和8年第2回臨時会の報第5号「専決処分の報告並びにその承認について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-may-extra-04",
+   "level": "normal",
+   "summary": "報第6号 専決処分の報告並びにその承認について",
+   "body": "令和8年第2回臨時会の報第6号「専決処分の報告並びにその承認について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-may-extra-05",
+   "level": "normal",
+   "summary": "報第7号 専決処分の報告並びにその承認について",
+   "body": "令和8年第2回臨時会の報第7号「専決処分の報告並びにその承認について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-may-extra-06",
+   "level": "normal",
+   "summary": "報第8号 弾力条項適用の報告について",
+   "body": "令和8年第2回臨時会の報第8号「弾力条項適用の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_rinji_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-01",
+   "level": "normal",
+   "summary": "議第48号 令和8年度大垣市一般会計補正予算（第2号）",
+   "body": "令和8年第2回定例会の議第48号「令和8年度大垣市一般会計補正予算（第2号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-02",
+   "level": "normal",
+   "summary": "議第49号 大垣市職員の分限に関する条例の一部改正について",
+   "body": "令和8年第2回定例会の議第49号「大垣市職員の分限に関する条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-03",
+   "level": "normal",
+   "summary": "議第50号 大垣市税条例の一部改正について",
+   "body": "令和8年第2回定例会の議第50号「大垣市税条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-04",
+   "level": "normal",
+   "summary": "議第51号 大垣市国民健康保険条例の一部改正について",
+   "body": "令和8年第2回定例会の議第51号「大垣市国民健康保険条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-05",
+   "level": "normal",
+   "summary": "議第52号 大垣市介護保険条例の一部改正について",
+   "body": "令和8年第2回定例会の議第52号「大垣市介護保険条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-06",
+   "level": "normal",
+   "summary": "議第53号 財産の取得について",
+   "body": "令和8年第2回定例会の議第53号「財産の取得について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-07",
+   "level": "normal",
+   "summary": "議第54号 財産の取得について",
+   "body": "令和8年第2回定例会の議第54号「財産の取得について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-08",
+   "level": "normal",
+   "summary": "議第55号 損害賠償の額の決定について",
+   "body": "令和8年第2回定例会の議第55号「損害賠償の額の決定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-09",
+   "level": "normal",
+   "summary": "議第56号 市道路線の認定について",
+   "body": "令和8年第2回定例会の議第56号「市道路線の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-10",
+   "level": "normal",
+   "summary": "議第57号 市道路線の廃止について",
+   "body": "令和8年第2回定例会の議第57号「市道路線の廃止について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-11",
+   "level": "normal",
+   "summary": "議第58号 大垣市副市長の選任について",
+   "body": "令和8年第2回定例会の議第58号「大垣市副市長の選任について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-12",
+   "level": "normal",
+   "summary": "議第59号 大垣市農業委員会委員の任命について",
+   "body": "令和8年第2回定例会の議第59号「大垣市農業委員会委員の任命について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-13",
+   "level": "normal",
+   "summary": "報第9号 繰越計算書の報告について",
+   "body": "令和8年第2回定例会の報第9号「繰越計算書の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-14",
+   "level": "normal",
+   "summary": "報第10号 繰越計算書の報告について",
+   "body": "令和8年第2回定例会の報第10号「繰越計算書の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_2_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-june-15",
+   "level": "normal",
+   "summary": "意見書 安定的な皇位継承に係る国会議論促進を求める意見書",
+   "body": "令和8年第2回定例会の意見書「安定的な皇位継承に係る国会議論促進を求める意見書」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html"
+  },
+  {
+   "bill_id": "ogaki-r8-september-01",
+   "level": "normal",
+   "summary": "議第61号 令和8年度大垣市一般会計補正予算（第3号）",
+   "body": "令和8年第3回定例会の議第61号「令和8年度大垣市一般会計補正予算（第3号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-02",
+   "level": "normal",
+   "summary": "議第62号 令和8年度大垣市国民健康保険事業会計補正予算（第1号）",
+   "body": "令和8年第3回定例会の議第62号「令和8年度大垣市国民健康保険事業会計補正予算（第1号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-03",
+   "level": "normal",
+   "summary": "議第63号 令和8年度大垣市介護保険事業会計補正予算（第1号）",
+   "body": "令和8年第3回定例会の議第63号「令和8年度大垣市介護保険事業会計補正予算（第1号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-04",
+   "level": "normal",
+   "summary": "議第64号 大垣市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
+   "body": "令和8年第3回定例会の議第64号「大垣市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-05",
+   "level": "normal",
+   "summary": "議第65号 大垣市景観条例の一部改正について",
+   "body": "令和8年第3回定例会の議第65号「大垣市景観条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-06",
+   "level": "normal",
+   "summary": "議第66号 財産の取得について",
+   "body": "令和8年第3回定例会の議第66号「財産の取得について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-07",
+   "level": "normal",
+   "summary": "議第67号 令和7年度大垣市公営企業会計未処分利益剰余金の処分について",
+   "body": "令和8年第3回定例会の議第67号「令和7年度大垣市公営企業会計未処分利益剰余金の処分について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-08",
+   "level": "normal",
+   "summary": "議第68号 人権擁護委員候補者の推薦について",
+   "body": "令和8年第3回定例会の議第68号「人権擁護委員候補者の推薦について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-09",
+   "level": "normal",
+   "summary": "認第1号 令和7年度大垣市一般会計及び特別会計決算の認定について",
+   "body": "令和8年第3回定例会の認第1号「令和7年度大垣市一般会計及び特別会計決算の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-10",
+   "level": "normal",
+   "summary": "認第2号 令和7年度大垣市公営企業会計決算の認定について",
+   "body": "令和8年第3回定例会の認第2号「令和7年度大垣市公営企業会計決算の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_3_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-september-11",
+   "level": "normal",
+   "summary": "意見書 ドナーミルクの利用拡大を求める意見書",
+   "body": "令和8年第3回定例会の意見書「ドナーミルクの利用拡大を求める意見書」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html"
+  },
+  {
+   "bill_id": "ogaki-r8-september-12",
+   "level": "normal",
+   "summary": "請願第1号 「核兵器禁止条約」に署名・批准を求める意見書採択についての請願書",
+   "body": "令和8年第3回定例会に提出された請願第1号「「核兵器禁止条約」に署名・批准を求める意見書採択についての請願書」です。公式の請願・陳情ページによると、2026年9月28日に不採択となりました。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html"
+  },
+  {
+   "bill_id": "ogaki-r8-september-13",
+   "level": "normal",
+   "summary": "請願第2号 要配慮個人情報の本人同意なき第三者提供の見直しを求める意見書提出についての請願",
+   "body": "令和8年第3回定例会に提出された請願第2号「要配慮個人情報の本人同意なき第三者提供の見直しを求める意見書提出についての請願」です。公式の請願・陳情ページによると、2026年9月28日に不採択となりました。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069488.html"
+  },
+  {
+   "bill_id": "ogaki-r8-december-01",
+   "level": "normal",
+   "summary": "議第69号 令和8年度大垣市一般会計補正予算（第4号）",
+   "body": "令和8年第4回定例会の議第69号「令和8年度大垣市一般会計補正予算（第4号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-02",
+   "level": "normal",
+   "summary": "議第70号 令和8年度大垣市病院事業会計補正予算（第1号）",
+   "body": "令和8年第4回定例会の議第70号「令和8年度大垣市病院事業会計補正予算（第1号）」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-03",
+   "level": "normal",
+   "summary": "議第71号 大垣市職員の給与に関する条例等の一部改正について",
+   "body": "令和8年第4回定例会の議第71号「大垣市職員の給与に関する条例等の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-04",
+   "level": "normal",
+   "summary": "議第72号 大垣市心身障害者医療費助成金条例等の一部改正について",
+   "body": "令和8年第4回定例会の議第72号「大垣市心身障害者医療費助成金条例等の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-05",
+   "level": "normal",
+   "summary": "議第73号 大垣市下水道条例の一部改正について",
+   "body": "令和8年第4回定例会の議第73号「大垣市下水道条例の一部改正について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-06",
+   "level": "normal",
+   "summary": "議第74号 請負契約の締結について",
+   "body": "令和8年第4回定例会の議第74号「請負契約の締結について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-07",
+   "level": "normal",
+   "summary": "議第75号 請負契約の締結について",
+   "body": "令和8年第4回定例会の議第75号「請負契約の締結について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-08",
+   "level": "normal",
+   "summary": "議第76号 財産の無償譲渡について",
+   "body": "令和8年第4回定例会の議第76号「財産の無償譲渡について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-09",
+   "level": "normal",
+   "summary": "議第77号 財産の無償譲渡について",
+   "body": "令和8年第4回定例会の議第77号「財産の無償譲渡について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-10",
+   "level": "normal",
+   "summary": "議第78号 損害賠償の額の決定について",
+   "body": "令和8年第4回定例会の議第78号「損害賠償の額の決定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-11",
+   "level": "normal",
+   "summary": "議第79号 損害賠償の額の決定について",
+   "body": "令和8年第4回定例会の議第79号「損害賠償の額の決定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-12",
+   "level": "normal",
+   "summary": "議第80号 指定管理者の指定について",
+   "body": "令和8年第4回定例会の議第80号「指定管理者の指定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-13",
+   "level": "normal",
+   "summary": "議第81号 市道路線の認定について",
+   "body": "令和8年第4回定例会の議第81号「市道路線の認定について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-14",
+   "level": "normal",
+   "summary": "議第82号 大垣市教育委員会委員の任命について",
+   "body": "令和8年第4回定例会の議第82号「大垣市教育委員会委員の任命について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-15",
+   "level": "normal",
+   "summary": "報第11号 専決処分の報告について",
+   "body": "令和8年第4回定例会の報第11号「専決処分の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-16",
+   "level": "normal",
+   "summary": "報第12号 専決処分の報告について",
+   "body": "令和8年第4回定例会の報第12号「専決処分の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-17",
+   "level": "normal",
+   "summary": "報第13号 専決処分の報告について",
+   "body": "令和8年第4回定例会の報第13号「専決処分の報告について」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69152/R8_4_gian1.pdf"
+  },
+  {
+   "bill_id": "ogaki-r8-december-18",
+   "level": "normal",
+   "summary": "意見書 医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書",
+   "body": "令和8年第4回定例会の意見書「医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書」です。審議結果は公式サイトの会議結果（画像）で公表されていますが、このサイトでは未転記です。最新の結果は公式資料をご確認ください。",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000069496.html"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "中田としや",
+   "faction": "日本共産党",
+   "topics": [
+    "国民健康保険について",
+    "農業委員会について",
+    "市民病院について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "粥川加奈子",
+   "faction": "民主クラブ",
+   "topics": [
+    "獣害対策について",
+    "水害対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "小田環",
+   "faction": "無所属の会",
+   "topics": [
+    "岐阜朝鮮学園の３市に対する補助金の多重申請について",
+    "ＮＨＫ未契約が引き起こした大垣市の不必要な財政支出について",
+    "クマ被害を起こさないための対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "梅崎げんいち",
+   "faction": "市議会公明党",
+   "topics": [
+    "高齢者の肺炎予防について",
+    "感震ブレーカーの普及啓発と設置促進の補助金制度創設について",
+    "ツキノワグマによる人身・生活環境等の被害防止について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "安藤よしひろ",
+   "faction": "大垣市議会自由民主党緑風会",
+   "topics": [
+    "地域防災を支える排水機場について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "小原一喜",
+   "faction": "大垣の風",
+   "topics": [
+    "学校における水泳授業の在り方について",
+    "南部学校給食センターＰＦＩ事業の事後評価について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "田中孝典",
+   "faction": "緑風会",
+   "topics": [
+    "ドローンを中心にした大垣市成長政策の実現について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "種田昌克",
+   "faction": "緑風会",
+   "topics": [
+    "大垣城の耐震性等について",
+    "電子投票の導入について",
+    "電子回覧板について",
+    "文化の担い手への支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "宮脇ちえ",
+   "faction": "市議会公明党",
+   "topics": [
+    "発達性読み書き障害（ディスレクシア）について",
+    "東公園整備事業における住民・子どもの意見反映とスケジュールについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "本田ゆみこ",
+   "faction": "市民ネットワーク",
+   "topics": [
+    "合理的配慮について",
+    "子どもの学習・生活支援について",
+    "ガキペイについて",
+    "守屋多々志美術館について",
+    "大垣駅南前地区市街地再開発事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "はんざわ多美",
+   "faction": "日本共産党",
+   "topics": [
+    "駅通りの商店街活性化に向けた取組について",
+    "夏休みのスイトピアセンターこどもんちについて",
+    "ガキペイカード利用の進捗について",
+    "介護保険の認定調査事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "長谷川つよし",
+   "faction": "緑風会",
+   "topics": [
+    "自治体ＤＸについて",
+    "地域おこし協力隊等事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_2_ippannsitumon.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "田中孝典",
+   "faction": "緑風会",
+   "topics": [
+    "激甚化する災害に対する防災施策の強化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "梅崎げんいち",
+   "faction": "市議会公明党",
+   "topics": [
+    "災害時における応援職員の受入れ体制について",
+    "医療的ケア児支援法の改正を踏まえた切れ目のない地域支援体制の構築について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "小田環",
+   "faction": "無所属の会",
+   "topics": [
+    "岐阜朝鮮学園による３市への多重申請の返還後に残る問題点について",
+    "ホームページ上での補助金一覧の公開による使途の見える化について",
+    "病児保育の市内実施と財政支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "中田としや",
+   "faction": "日本共産党",
+   "topics": [
+    "学校における補助教材に係る保護者負担軽減について",
+    "大垣駅南前地区市街地再開発事業について",
+    "身寄りのない高齢者等への支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "安藤よしひろ",
+   "faction": "大垣市議会自由民主党緑風会",
+   "topics": [
+    "市民の命を守る防災力の強化について",
+    "武道館東花ハス池の魅力発信と今後の取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "宮脇ちえ",
+   "faction": "市議会公明党",
+   "topics": [
+    "小さな命をつなぐ母乳バンクについて",
+    "激甚化する大雨災害に備える防災・減災対策について",
+    "次世代へつなぐ平和啓発の取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "長谷川つよし",
+   "faction": "緑風会",
+   "topics": [
+    "健康寿命延伸に向けた取組について",
+    "スマホ・ＳＮＳとともに生きる子どもたちのウエルビーイングについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "はんざわ多美",
+   "faction": "日本共産党",
+   "topics": [
+    "スイトピアセンターのリニューアルについて",
+    "地域公共交通計画の今後について",
+    "道路の陥没について",
+    "中学校の自閉症・情緒障がい特別支援学級と通級指導教室及び個別支援計画について",
+    "給食センターの有効活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "本田ゆみこ",
+   "faction": "市民ネットワーク",
+   "topics": [
+    "福祉避難所について",
+    "図書館の在り方について",
+    "市民病院の経営について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "種田昌克",
+   "faction": "緑風会",
+   "topics": [
+    "防災資機材の更新と備蓄・受援拠点について",
+    "都市公園の整備と木陰を生かしたまちづくりについて",
+    "市民プールの安全確保について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "粥川加奈子",
+   "faction": "民主クラブ",
+   "topics": [
+    "井戸水利用者による下水道利用について",
+    "子どもを産み育てる男女のための支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "小原一喜",
+   "faction": "大垣の風",
+   "topics": [
+    "生活道路における交通安全対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_3_ippannsitumon.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "中田としや",
+   "faction": "日本共産党",
+   "topics": [
+    "中小企業支援について",
+    "学校における文化芸術の鑑賞・体験機会について",
+    "ＡＩ活用と情報セキュリティーについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "小田環",
+   "faction": "無所属の会",
+   "topics": [
+    "ＮＨＫ受信契約の未契約問題について",
+    "北朝鮮による拉致問題の啓発について",
+    "病児保育施設の市内拡充について",
+    "ハラスメント防止対策及びハラスメント防止条例の制定について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "長谷川つよし",
+   "faction": "緑風会",
+   "topics": [
+    "ゼロカーボンシティおおがきの推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "小原一喜",
+   "faction": "大垣の風",
+   "topics": [
+    "国勢調査の結果を踏まえた今後の市政について",
+    "電子投票の導入について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "はんざわ多美",
+   "faction": "日本共産党",
+   "topics": [
+    "高齢者・障がい者の地域公共交通の充実について",
+    "鶴見斎場のリニューアルと情報発信について",
+    "学校施設の利活用の今後について",
+    "スイトピアセンター利用アンケートの結果について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "安藤よしひろ",
+   "faction": "大垣市議会自由民主党緑風会",
+   "topics": [
+    "特定外来生物「クビアカツヤカミキリ」から市の緑を守る対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "種田昌克",
+   "faction": "緑風会",
+   "topics": [
+    "誰一人取り残さない避難者支援と地域防災力の向上について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "宮脇ちえ",
+   "faction": "市議会公明党",
+   "topics": [
+    "斎場施設の在り方に関する基本方針について",
+    "持続可能な自治会運営に向けた自治会長支援と情報共有について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "本田ゆみこ",
+   "faction": "市民ネットワーク",
+   "topics": [
+    "老人福祉センターの浴場運営について",
+    "新大垣城ホールについて",
+    "大垣駅南前地区市街地再開発事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "粥川加奈子",
+   "faction": "民主クラブ",
+   "topics": [
+    "介護支援ボランティア制度の導入について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "梅崎げんいち",
+   "faction": "市議会公明党",
+   "topics": [
+    "災害関連死を防ぐ災害リハビリテーションと地域リハビリテーションの充実について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69393/R8_4_ippannsitumon.pdf",
+   "sort_order": 11
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "小原一喜",
+   "role": "議員",
+   "faction": "大垣の風",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "宮脇ちえ",
+   "role": "議員",
+   "faction": "市議会公明党",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "本田ゆみこ",
+   "role": "議員",
+   "faction": "市民ネットワーク",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "安藤よしひろ",
+   "role": "議員",
+   "faction": "大垣市議会自由民主党緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "小田環",
+   "role": "議員",
+   "faction": "無所属の会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "種田昌克",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "梅崎げんいち",
+   "role": "議員",
+   "faction": "市議会公明党",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "はんざわ多美",
+   "role": "議員",
+   "faction": "日本共産党",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "不破光司",
+   "role": "副議長",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "近沢正",
+   "role": "議長",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "中田としや",
+   "role": "議員",
+   "faction": "日本共産党",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "空英明",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "関谷和彦",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "長谷川つよし",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 16,
+   "name": "粥川加奈子",
+   "role": "議員",
+   "faction": "民主クラブ",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 17,
+   "name": "田中孝典",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 18,
+   "name": "日比野芳幸",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 19,
+   "name": "川上孝浩",
+   "role": "議員",
+   "faction": "自民クラブ",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 20,
+   "name": "岩井哲二",
+   "role": "議員",
+   "faction": "自民クラブ",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 21,
+   "name": "石川まさと",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  },
+  {
+   "seat_number": 22,
+   "name": "林新太郎",
+   "role": "議員",
+   "faction": "緑風会",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/0000070968.html"
+  }
+ ]
 }

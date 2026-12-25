@@ -1,7 +1,7 @@
-:root{--ink:#3a6b4a;--muted:#3a6b4a;--navy:#3a6b4a;--navy-dark:#3a6b4a;--accent:#3a6b4a;--line:#3a6b4a;--bg:#fff;--panel:#eaf4ee;--focus:#3a6b4a}
+:root{--ink:#4a6b7a;--muted:#4a6b7a;--navy:#4a6b7a;--navy-dark:#4a6b7a;--accent:#4a6b7a;--line:#4a6b7a;--bg:#fff;--panel:#eef3f6;--focus:#4a6b7a}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
-a{color:#3a6b4a;text-decoration:underline;text-underline-offset:2px}
+a{color:#4a6b7a;text-decoration:underline;text-underline-offset:2px}
 a:hover{color:var(--navy-dark)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 header.site{background:var(--navy);color:#fff;padding:14px 20px}
@@ -26,7 +26,7 @@ th{background:var(--panel)}
 .card h4{margin:0 0 6px}
 .note{color:var(--muted)}
 input[type="search"]{font:inherit;padding:10px;width:min(560px,100%);border:2px solid var(--muted);border-radius:8px;color:var(--ink)}
-input[type="search"]::placeholder{color:#3a6b4a;opacity:1}
+input[type="search"]::placeholder{color:#4a6b7a;opacity:1}
 label{font-weight:700;display:block;margin-bottom:6px}
 .councilors{columns:2;max-width:720px}
 @media(max-width:640px){.councilors{columns:1}th,td{padding:6px}}
