@@ -12,3 +12,5 @@ export const HERO_IMAGE_ALT =
   "乙川とあま城、桜を望む中津川市らしい風景のイラスト";
 export const LAST_UPDATED = "2026-12-28";
 export const NEXT_UPDATE = "2027-01-04";
+
+// 公開日 2026-12-28
